@@ -23,8 +23,8 @@
 ## Start kafka
     bin/kafka-server-start.sh config/server-n.properties &
 
-## Create replicated topic
-    bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor n --partitions n --topic my-replicated-topic
+## Create partitioned and replicated topic
+    bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor n --partitions n --topic my-partitioned-topic
 
 ## Describe the new topic
-    bin/kafka-topics.sh --describe --zookeeper localhost:2181 --topic my-replicated-topic
+    bin/kafka-topics.sh --describe --zookeeper localhost:2181 --topic my-partitioned-topic
