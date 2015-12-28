@@ -17,11 +17,11 @@
                     port=9092+(n)
                     log.dir=/tmp/kafka-logs-n
 
-## Start zookeeper 
-    bin/zookeeper-server-start.sh config/zookeeper.properties > zookeeper.log &
+## Start zookeeper (started with Ambari, don't do it)
+    bin/zookeeper-server-start.sh config/zookeeper.properties > logs/zookeeper.log &
 
 ## Start kafka
-    bin/kafka-server-start.sh config/server-n.properties &
+    bin/kafka-server-start.sh config/server-n.properties > logs/kafka.log &
 
 ## Create partitioned and replicated topic
     bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor n --partitions n --topic my-partitioned-topic
