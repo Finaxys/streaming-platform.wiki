@@ -18,7 +18,7 @@
                     log.dir=/tmp/kafka-logs-n
 
 ## Start zookeeper 
-    **if it's started via Ambari, don't do it**
+    if it's started via Ambari, don't do it.
     bin/zookeeper-server-start.sh config/zookeeper.properties > logs/zookeeper.log &
 
 ## Start kafka
@@ -29,3 +29,9 @@
 
 ## Describe the new topic
     bin/kafka-topics.sh --describe --zookeeper localhost:2181 --topic my-partitioned-topic
+
+## Send a message from server with n-id
+    bin/kafka-console-producer.sh --broker-list localhost:9092+(n) --topic my-partitioned-topic
+
+## Start a consumer
+    bin/kafka-console-consumer.sh --zookeeper localhost:2181 --topic my-partitioned-topic --from-beginning
