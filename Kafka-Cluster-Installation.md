@@ -17,7 +17,8 @@
                     port=9092+(n)
                     log.dir=/tmp/kafka-logs-n
 
-## Start zookeeper (started with Ambari, don't do it)
+## Start zookeeper 
+    **if it's started via Ambari, don't do it .**
     bin/zookeeper-server-start.sh config/zookeeper.properties > logs/zookeeper.log &
 
 ## Start kafka
