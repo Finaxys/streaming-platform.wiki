@@ -1,4 +1,4 @@
-# Kafka Installation
+# Kafka multi-broker cluster Installation
 
 ## Download kafka
     cd /root/kafka
@@ -19,3 +19,11 @@
                     broker.id=n
                     port=9092+(n)
                     log.dir=/tmp/kafka-logs-n
+## start kafka
+    bin/kafka-server-start.sh config/server-n.properties &
+
+## create replicated topic
+    bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor n --partitions n --topic my-replicated-topic
+
+## describe the new topic
+    bin/kafka-topics.sh --describe --zookeeper localhost:2181 --topic my-replicated-topic
