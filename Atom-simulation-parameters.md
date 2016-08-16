@@ -3,9 +3,22 @@ In this project, you can control a certain number of the simulation parameters.
 Those parameters are located in the [`config.properties`](https://github.com/Finaxys/streaming-platform/blob/master/inject-layer/src/main/resources/config.properties) file in the `inject-layer` package.
 
 
+<!-- MarkdownTOC -->
 
+- [ATOM properties](#atom-properties)
+	- [Time related properties](#time-related-properties)
+	- [Agents properties](#agents-properties)
+	- [OrderBook \(symbols\) properties](#orderbook-symbols-properties)
+	- [Market makers properties](#market-makers-properties)
+- [Kafka properties](#kafka-properties)
+
+<!-- /MarkdownTOC -->
+
+
+<a name="atom-properties"></a>
 ## ATOM properties
 
+<a name="time-related-properties"></a>
 ### Time related properties
 
 | Property | Signification | Default value |
@@ -19,6 +32,7 @@ Those parameters are located in the [`config.properties`](https://github.com/Fin
 | simul.time.closehour | The market's closing hour | 17:30 |
 
 
+<a name="agents-properties"></a>
 ### Agents properties
 
 | Property | Signification | Default value |
@@ -33,6 +47,7 @@ Those parameters are located in the [`config.properties`](https://github.com/Fin
 | simul.agent.maxquantity | Used to generate quantities when agent send orders | 50 |
 
 
+<a name="orderbook-symbols-properties"></a>
 ### OrderBook (symbols) properties
 
 | Property | Signification | Default value |
@@ -43,6 +58,7 @@ Those parameters are located in the [`config.properties`](https://github.com/Fin
 
 
 
+<a name="market-makers-properties"></a>
 ### Market makers properties
 | Property | Signification | Default value |
 |---|---|---|
@@ -51,6 +67,7 @@ Those parameters are located in the [`config.properties`](https://github.com/Fin
 
 
 
+<a name="kafka-properties"></a>
 ## Kafka properties
 
 | Property | Signification | Default value |
