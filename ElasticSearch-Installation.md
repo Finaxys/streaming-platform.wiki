@@ -58,6 +58,4 @@ To install it, just copy/paste en run the following command:
 
 Check the ElasticSearch-Head plugin through: 
 
-> ```ruby
 > [http://localhost:9200/_plugin/head/](http://localhost:9200/_plugin/head/)
-> ```
