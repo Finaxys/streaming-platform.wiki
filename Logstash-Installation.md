@@ -1,24 +1,15 @@
 # Logstash
 
-*TODO*
-
 ## Requirements
 
 * Linux
 * At least Java 7
-* The command line wget
 
 ## How to install 
 
-Download the Logstash 2.1.1 tar:
-> ```ruby
-> wget https://download.elastic.co/logstash/logstash/logstash-2.1.1.tar.gz
-> ```
+Just [download](https://www.elastic.co/downloads/logstash) and extract Logstash where you want to install it. Here, we are using the last version available (2.3.4).
 
-Extract it:
-> ```ruby
-> tar xvf logstash-2.1.1.tar.gz
-> ```
+Further on, the environment variable `$LOGSTASH_HOME` will contain the path to the Logstash installation folder.
 
 ## How to configure Logstash to consume data from Kafka topic and send it to Elasticsearch 
 
@@ -73,5 +64,5 @@ Create a Logstash configuration file named test.config:
 
 Run a Logstash agent with the configuration file test.config:
 > ```ruby
-> logstash-2.1.1/bin/logstash agent -f ../config/test.config
+> $LOGSTASH_HOME/bin/logstash agent -f ../config/test.config
 > ```
