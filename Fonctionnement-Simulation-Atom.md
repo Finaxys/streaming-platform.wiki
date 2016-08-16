@@ -14,8 +14,7 @@
 - [3 - Log pour les *Exec*, *Agent* et *Price*](#3---log-pour-les-exec-agent-et-price)
     - [3.1 - Où interviennent t'ils ?](#31---où-interviennent-tils-)
     - [3.2 Analyse de la fonction *OrderBook.fixingEachContinuous\(\)*](#32-analyse-de-la-fonction-orderbookfixingeachcontinuous)
-    - [3.3 Analyse de la fonction *OrderBook.fixingEndPreopening\(\)*](#33-analyse-de-la-fonction-orderbookfixingendpreopening)
-    - [3.4 - Contenu des logs *Exec*, *Agent* et *Price*](#34---contenu-des-logs-exec-agent-et-price)
+    - [3.3 - Contenu des logs *Exec*, *Agent* et *Price*](#33---contenu-des-logs-exec-agent-et-price)
 
 <!-- /MarkdownTOC -->
 
@@ -292,15 +291,9 @@ for(
 
 
 
-<a name="33-analyse-de-la-fonction-orderbookfixingendpreopening"></a>
-### 3.3 Analyse de la fonction *OrderBook.fixingEndPreopening()*
 
-Voir le document joint *"fixingEndPreopeningMethod.java"* qui est une version commentée et clarifiée de la méthode ***fixingEndPreopening()*** originale d'ATOM (clarifiée signifie renommage des variables "var1, var2, ..." en des noms plus significatifs).
-
-
-
-<a name="34---contenu-des-logs-exec-agent-et-price"></a>
-### 3.4 - Contenu des logs *Exec*, *Agent* et *Price*
+<a name="33---contenu-des-logs-exec-agent-et-price"></a>
+### 3.3 - Contenu des logs *Exec*, *Agent* et *Price*
 
 * Exec
 	* *Exec; agentSenderName-orderExtId*
