@@ -25,6 +25,7 @@ Check your local ElasticSearch instance through:
 Your favorite browser should return a JSON message:
 
 >
+
 ```json
 {
   "name" : "my-node",
