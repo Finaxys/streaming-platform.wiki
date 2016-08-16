@@ -13,7 +13,7 @@
     - [2.4 - Log d'un Day en détails](#24---log-dun-day-en-détails)
 - [3 - Log pour les *Exec*, *Agent* et *Price*](#3---log-pour-les-exec-agent-et-price)
     - [3.1 - Où interviennent t'ils ?](#31---où-interviennent-tils-)
-    - [3.2 Analyse de la fonction *OrderBook.fixingEachContinuous\(\)*](#32-analyse-de-la-fonction-orderbookfixingeachcontinuous)
+    - [3.2 - Analyse de la fonction *OrderBook.fixingEachContinuous\(\)*](#32---analyse-de-la-fonction-orderbookfixingeachcontinuous)
     - [3.3 - Contenu des logs *Exec*, *Agent* et *Price*](#33---contenu-des-logs-exec-agent-et-price)
 
 <!-- /MarkdownTOC -->
@@ -244,8 +244,8 @@ Pour plus d'information, se référer au document joint *"fixingEndPreopeningMet
 
 
 
-<a name="32-analyse-de-la-fonction-orderbookfixingeachcontinuous"></a>
-### 3.2 Analyse de la fonction *OrderBook.fixingEachContinuous()*
+<a name="32---analyse-de-la-fonction-orderbookfixingeachcontinuous"></a>
+### 3.2 - Analyse de la fonction *OrderBook.fixingEachContinuous()*
 
 **Tout le traitement de la méthode se fait dans une boucle *for* dont voici les instructions de contrôle :**
 
