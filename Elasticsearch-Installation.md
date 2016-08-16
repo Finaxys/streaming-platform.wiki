@@ -27,10 +27,10 @@ Your favorite browser should return a JSON message:
 >
 ```json
 {
-  "name" : "my-node", // your node name
-  "cluster_name" : "my-cluster", // your cluster name
+  "name" : "my-node", -- "your node name"
+  "cluster_name" : "my-cluster", -- "your cluster name"
   "version" : {
-    "number" : "2.3.5", // the version of ElasticSearch you are using
+    "number" : "2.3.5", -- "the version of ElasticSearch you are using"
     "build_hash" : "90f439ff60a3c0f497f91663701e64ccd01edbb4",
     "build_timestamp" : "2016-07-27T10:36:52Z",
     "build_snapshot" : false,
