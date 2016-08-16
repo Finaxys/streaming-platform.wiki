@@ -20,5 +20,5 @@ Further on, the environment variable $KIBANA_HOME will contain the path to the K
 
 Check the Kibana interface through: 
 
-> [http://localhost:5601/kibana](http://localhost:5601/kibana) to get acces to Kibana interface
+> [http://localhost:5601/app/kibana](http://localhost:5601/app/kibana) to get acces to Kibana interface
 > [http://localhost:5601/status](http://localhost:5601/status) to get the Kibana server status
