@@ -10,6 +10,8 @@
 
 [Download](https://www.elastic.co/downloads/kibana) a Kibana version compatible with your ElasticSearch version and extract it where you want to install it.
 
+Further on, the environment variable $KIBANA_HOME will contain the path to the Kibana installation folder.
+
 ## How to run a Kibana
 
 > ```ruby
