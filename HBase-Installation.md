@@ -1,7 +1,12 @@
-# HBase
+<!-- MarkdownTOC -->
 
-*TODO*
+- [How to install](#how-to-install)
+- [How to run HBase](#how-to-run-hbase)
 
+<!-- /MarkdownTOC -->
+
+
+<a name="how-to-install"></a>
 ## How to install 
 
 Download the HBase 1.1.2 tar:
@@ -34,13 +39,14 @@ edit conf/hbase-site.xml :
 </configuration>
 > ```
 
-## How to run Elasticsearch 
+<a name="how-to-run-hbase"></a>
+## How to run HBase 
 
 Run a local HBase instance:
 > ```ruby
 > bin/start-hbase.sh >hbase.log & 
 > ```
 
-Check your local Elasticsearch instance through: 
+Check your local HBase instance through: 
 
 > [http://localhost:16010/](http://localhost:16010/).
