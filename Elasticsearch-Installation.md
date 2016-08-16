@@ -1,12 +1,9 @@
-# Elasticsearch
-
-*TODO*
+# ElasticSearch
 
 ## Requirements
 
 * Linux/Unix
 * At least Java 7
-* The command line wget
 
 ## How to install 
 
@@ -27,6 +24,7 @@ Check your local ElasticSearch instance through:
 
 Your favorite browser should return a JSON message:
 
+>
 ```json
 {
   "name" : "my-node", // your node name
@@ -41,6 +39,7 @@ Your favorite browser should return a JSON message:
   "tagline" : "You Know, for Search"
 }
 ```
+>
 
 Your local ElasticSearch instance was launched with a default configuration.
 However, you can change the configuration of your ElasticSearch instance through the file:
