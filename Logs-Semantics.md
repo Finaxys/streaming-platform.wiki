@@ -1,5 +1,5 @@
 
-<!-- MarkdownTOC -->
+
 
 - [1 - Timeline des logs au cours d'une simulation](#1---timeline-des-logs-au-cours-dune-simulation)
 - [2 - Anatomie des différents logs](#2---anatomie-des-différents-logs)
@@ -10,7 +10,7 @@
         - [2.5 - Agent](#25---agent)
         - [2.6 - Price](#26---price)
 
-<!-- /MarkdownTOC -->
+
 
 
 <a name="1---timeline-des-logs-au-cours-dune-simulation"></a>
