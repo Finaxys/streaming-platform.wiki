@@ -54,7 +54,7 @@ Those parameters are located in the [`config.properties`](https://github.com/Fin
 |---|---|---|
 | atom.orderbooks | Property used to choose a certain OrderBook or use random ones (here we use DOW30 with symbols defined in symbols-orderbooks-DOW30 property) | DOW30 |
 | atom.orderbooks.random | The number of random OrderBooks to create if we choose to use random order books in the simulation | 10 |
-| symbols.orderbooks.DOW30 | The list of symbols for the DOW30 (an OrderBook corresponds to one symbol) | MMM,AXP,AAPL,...,WMT |
+| symbols.orderbooks.DOW30 | The list of symbols for the DOW30 (an OrderBook corresponds to one symbol) | See config file |
 
 
 
