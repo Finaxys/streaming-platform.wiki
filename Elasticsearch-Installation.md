@@ -4,63 +4,59 @@
 
 ## Requirements
 
-* Linux
+* Linux/Unix
 * At least Java 7
 * The command line wget
 
 ## How to install 
 
-Download the Elasticsearch 2.1.1 tar:
+Just [download](https://www.elastic.co/downloads/elasticsearch) and extract ElasticSearch where you want to install it. Here, we are using the last version available (2.3.5).
+
+Further on, the environment variable `$ELASTIC_HOME` will contain the path to the ElasticSearch installation folder.
+
+## How to run ElasticSearch 
+
+Run a local ElasticSearch instance in daemon:
 > ```ruby
-> wget https://download.elasticsearch.org/elasticsearch/release/org/elasticsearch/distribution/tar/elasticsearch/2.1.1/elasticsearch-2.1.1.tar.gz
+> $ELASTIC_HOME/bin/elasticsearch -d
 > ```
 
-Extract it:
-> ```ruby
-> tar xvf elasticsearch-2.1.1.tar.gz
-> ```
-
-## How to run Elasticsearch 
-
-Run a local elasticsearch instance in daemon:
-> ```ruby
-> elasticsearch-2.1.1/bin/elasticsearch -d
-> ```
-
-Check your local Elasticsearch instance through: 
+Check your local ElasticSearch instance through: 
 
 > [http://localhost:9200/](http://localhost:9200/).
 
 Your favorite browser should return a JSON message:
-> ```json
-> {
->   "name" : "Nekra",
->   "cluster_name" : "elasticsearch",
->   "version" : {
->     "number" : "2.1.1",
->     "build_hash" : "40e2c53a6b6c2972b3d13846e450e66f4375bd71",
->     "build_timestamp" : "2015-12-15T13:05:55Z",
->     "build_snapshot" : false,
->     "lucene_version" : "5.3.1"
->   },
->   "tagline" : "You Know, for Search"
-> }
-> ```
 
-Your local Elasticsearch instance was launched with a default configuration.
+```json
+{
+  "name" : "my-node", // your node name
+  "cluster_name" : "my-cluster", // your cluster name
+  "version" : {
+    "number" : "2.3.5", // the version of ElasticSearch you are using
+    "build_hash" : "90f439ff60a3c0f497f91663701e64ccd01edbb4",
+    "build_timestamp" : "2016-07-27T10:36:52Z",
+    "build_snapshot" : false,
+    "lucene_version" : "5.5.0"
+  },
+  "tagline" : "You Know, for Search"
+}
+```
 
+Your local ElasticSearch instance was launched with a default configuration.
 However, you can change the configuration of your ElasticSearch instance through the file:
 > ```ruby
-> elasticsearch-2.1.1/config/elasticsearch.yml
+> $ELASTIC_HOME/config/elasticsearch.yml
 > ```
 
-## Elasticsearch-head plugin
+## ElasticSearch-head plugin
 
-Elasticsearch-head is a web front end for browsing and interacting with an Elasticsearch cluster.
+ElasticSearch-Head is a web front end for browsing and interacting with an ElasticSearch cluster.
+
+To install it, just copy/paste en run the following command: 
 > ```ruby
-> elasticsearch-2.1.1/bin/plugin install mobz/elasticsearch-head
+> $ELASTIC_HOME/bin/plugin install mobz/elasticsearch-head
 > ```
 
-Check the Elasticsearch-head plugin through: 
+Check the ElasticSearch-Head plugin through: 
 
 > [http://localhost:9200/_plugin/head/](http://localhost:9200/_plugin/head/)
