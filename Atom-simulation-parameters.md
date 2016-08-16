@@ -1,6 +1,6 @@
 In this project, you can control a certain number of the simulation parameters.  
 
-Those parameters are located in the `config.properties` files.
+Those parameters are located in the [`config.properties`](https://github.com/Finaxys/streaming-platform/blob/master/inject-layer/src/main/resources/config.properties) file in the `inject-layer` package.
 
 
 
@@ -23,7 +23,6 @@ Those parameters are located in the `config.properties` files.
 
 | Property | Signification | Default value |
 |---|---|---|
-
 | atom.agents | Used to choose between anonymous agents or agents with names for the simulation. List of named agents is defined in the *symbols.agents.basic* property.| random |
 | atom.agents.random | Number of anonymous agents to create if value of *atom.agents* property is defined to *random* | 100 |
 | symbols.agents.basic | The list of agent names to use if the property "atom-agents" is set to "basic" | Paul,...,Alain |
