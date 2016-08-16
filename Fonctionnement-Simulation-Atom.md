@@ -37,7 +37,7 @@ ATOM va simuler chaque journée et itérer à travers chaque période de la jour
 
 Typiquement, il y a 3 périodes qui correspondent au pre-opening, à la journée de marché en elle même et à la fermeture (fixing).
 
----
+
 
 <a name="11---que-se-passe-t-il-durant-un-tick-"></a>
 ### 1.1 - Que se passe-t-il durant un Tick ?
@@ -53,7 +53,7 @@ Voici les actions effectuées pour chaque *Tick* :
     Cette procédure est lancée seulement durant la journée et pas pendant la pré-ouverture ou la fermeture.
 3. **Log du tick** et passer au tick suivant
 
----
+
 
 <a name="12---comment-atom-passe-t-il-de-période-en-période-"></a>
 ### 1.2 - Comment ATOM passe-t-il de période en période ?
@@ -70,7 +70,7 @@ Cette procédure (*OrderBook.fixingEndPreopening()*) n'est lancée que :
 * Lorsqu'on passe de la période de pré-ouverture à l'ouverture réelle de la journée
 * Et après la période de fermeture, quand on ferme réellement le marché avant de passer à la journée suivante.
 
----
+
 
 <a name="13---comment-atom-passe-t-il-de-jour-en-jour-"></a>
 ### 1.3 - Comment ATOM passe-t-il de jour en jour ?
@@ -83,15 +83,12 @@ Une fois l'ensemble des périodes de la journée traitées et le marché fermé 
 	* Pour chaque *OrderBook*, ATOM extrait le dernier prix fixé (si un prix a été fixé) et l'ajoute à la liste des prix de l'*OrderBook* (attribut *OrderBook.extLastPrices*)
 * Si la journée traitée était la dernière, alors on supprime toutes les données en mémoire et la simulation s'arrête
 
----
+
 
 ---
 
 ---
 
----
-
----
 
 
 <a name="2---logs-pour-ordre-tick-et-day"></a>
@@ -103,7 +100,7 @@ Une fois l'ensemble des périodes de la journée traitées et le marché fermé 
 Les logs des ordres interviennent à chaque *Tick* et pour chaque Agent qui passe un *Ordre*.  
 Un *Tick* est loggé dès lors qu'il est terminé, et il en va de même pour les logs de *Day*.
 
----
+
 
 <a name="22---log-dun-ordre-en-détails"></a>
 ### 2.2 - Log d'un *Ordre* en détails
@@ -145,7 +142,7 @@ Un log d'*Order* est composé de
 
 * *Order; obName; sender; extId; type; dir; price; quty; valid*
 
----
+
 
 <a name="23---log-dun-tick-en-détails"></a>
 ### 2.3 - Log d'un Tick en détails
@@ -156,7 +153,7 @@ Un log de *Tick* est composé de
 
 * *Tick; numTick; obName; bestask; bestbid; lastPrice*
 
----
+
 
 <a name="24---log-dun-day-en-détails"></a>
 ### 2.4 - Log d'un Day en détails
@@ -168,15 +165,12 @@ Un log de *Day* est composé de
 * *Day; NumDay; obName; FirstfixedPrice; LowestPrice; HighestPrice; lastFixedPrice; nbPricesFixed*
 
 
----
+
 
 ---
 
 ---
 
----
-
----
 
 
 <a name="3---log-pour-les-exec-agent-et-price"></a>
@@ -222,7 +216,7 @@ Pour plus d'information, se référer au document joint *"fixingEndPreopeningMet
 
 
 
----
+
 
 <a name="32-analyse-de-la-fonction-orderbookfixingeachcontinuous"></a>
 ### 3.2 Analyse de la fonction *OrderBook.fixingEachContinuous()*
@@ -268,7 +262,7 @@ for(
 	* L'*Exec* du vendeur si l'*Ordre* est complètement exécuté (toute la quantité de l'*Ordre* a été vendue)
 	* L'*Exec* de l'acheteur si l'*Ordre* est complètement exécuté (toute la quantité de l'*Ordre* a été achetée)
 
----
+
 
 
 <a name="33-analyse-de-la-fonction-orderbookfixingendpreopening"></a>
@@ -276,7 +270,7 @@ for(
 
 Voir le document joint *"fixingEndPreopeningMethod.java"* qui est une version commentée et clarifiée de la méthode ***fixingEndPreopening()*** originale d'ATOM (clarifiée signifie renommage des variables "var1, var2, ..." en des noms plus significatifs).
 
----
+
 
 <a name="34---contenu-des-logs-exec-agent-et-price"></a>
 ### 3.4 - Contenu des logs *Exec*, *Agent* et *Price*
