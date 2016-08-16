@@ -1,7 +1,28 @@
-# Analyse fonctionnement interne ATOM
+
+
+<!-- MarkdownTOC -->
+
+- [1 - Explication générale de la simulation](#1---explication-générale-de-la-simulation)
+    - [1.1 - Que se passe-t-il durant un Tick ?](#11---que-se-passe-t-il-durant-un-tick-)
+    - [1.2 - Comment ATOM passe-t-il de période en période ?](#12---comment-atom-passe-t-il-de-période-en-période-)
+    - [1.3 - Comment ATOM passe-t-il de jour en jour ?](#13---comment-atom-passe-t-il-de-jour-en-jour-)
+- [2 - Logs pour *Ordre*, *Tick* et *Day*](#2---logs-pour-ordre-tick-et-day)
+    - [2.1 - Où interviennent t'ils ?](#21---où-interviennent-tils-)
+    - [2.2 - Log d'un *Ordre* en détails](#22---log-dun-ordre-en-détails)
+    - [2.3 - Log d'un Tick en détails](#23---log-dun-tick-en-détails)
+    - [2.4 - Log d'un Day en détails](#24---log-dun-day-en-détails)
+- [3 - Log pour les *Exec*, *Agent* et *Price*](#3---log-pour-les-exec-agent-et-price)
+    - [3.1 - Où interviennent t'ils ?](#31---où-interviennent-tils-)
+    - [3.2 Analyse de la fonction *OrderBook.fixingEachContinuous\(\)*](#32-analyse-de-la-fonction-orderbookfixingeachcontinuous)
+    - [3.3 Analyse de la fonction *OrderBook.fixingEndPreopening\(\)*](#33-analyse-de-la-fonction-orderbookfixingendpreopening)
+    - [3.4 - Contenu des logs *Exec*, *Agent* et *Price*](#34---contenu-des-logs-exec-agent-et-price)
+
+<!-- /MarkdownTOC -->
 
 
 
+
+<a name="1---explication-générale-de-la-simulation"></a>
 ## 1 - Explication générale de la simulation
 
 La simulation est lancée via la méthode *Simulation.run()* qui prend deux paramètres en entrée :
@@ -18,6 +39,7 @@ Typiquement, il y a 3 périodes qui correspondent au pre-opening, à la journée
 
 ---
 
+<a name="11---que-se-passe-t-il-durant-un-tick-"></a>
 ### 1.1 - Que se passe-t-il durant un Tick ?
 
 On a vu que la simulation itère à travers chaque journée, puis chaque période d'une journée donnée et enfin chaque Tick d'une période donnée.
@@ -33,6 +55,7 @@ Voici les actions effectuées pour chaque *Tick* :
 
 ---
 
+<a name="12---comment-atom-passe-t-il-de-période-en-période-"></a>
 ### 1.2 - Comment ATOM passe-t-il de période en période ?
 
 Chaque période possède un attribut *fixingMechanism* qui permet de savoir si c'est une période de pré-ouverture/fermeture (*fixingMechanism* vaut 1) ou bien si c'est une période continue (*fixingMechanism* vaut alors 0).
@@ -49,6 +72,7 @@ Cette procédure (*OrderBook.fixingEndPreopening()*) n'est lancée que :
 
 ---
 
+<a name="13---comment-atom-passe-t-il-de-jour-en-jour-"></a>
 ### 1.3 - Comment ATOM passe-t-il de jour en jour ?
 
 Une fois l'ensemble des périodes de la journée traitées et le marché fermé : 
@@ -70,8 +94,10 @@ Une fois l'ensemble des périodes de la journée traitées et le marché fermé 
 ---
 
 
+<a name="2---logs-pour-ordre-tick-et-day"></a>
 ## 2 - Logs pour *Ordre*, *Tick* et *Day*
 
+<a name="21---où-interviennent-tils-"></a>
 ### 2.1 - Où interviennent t'ils ?
 
 Les logs des ordres interviennent à chaque *Tick* et pour chaque Agent qui passe un *Ordre*.  
@@ -79,6 +105,7 @@ Un *Tick* est loggé dès lors qu'il est terminé, et il en va de même pour les
 
 ---
 
+<a name="22---log-dun-ordre-en-détails"></a>
 ### 2.2 - Log d'un *Ordre* en détails
 
 Pour chaque *Agent*, on passe en revue tous les *OrderBook* et pour chaque *OrderBook*, on interpelle 3 fois l'*Agent* via trois méthodes : 
@@ -120,6 +147,7 @@ Un log d'*Order* est composé de
 
 ---
 
+<a name="23---log-dun-tick-en-détails"></a>
 ### 2.3 - Log d'un Tick en détails
 
 Une fois qu'on a fait appel à tous les *Agent* et que tous *Ordre* ont été loggés, on log le *Tick* courrant via *Logger.tick(Day, Collection<OrderBook>)*.  
@@ -130,6 +158,7 @@ Un log de *Tick* est composé de
 
 ---
 
+<a name="24---log-dun-day-en-détails"></a>
 ### 2.4 - Log d'un Day en détails
 
 Une fois que toutes les périodes de la journée sont passées et qu'on a fermé le marché via *MarketPlace.close()* on log le *Day*.  
@@ -150,8 +179,10 @@ Un log de *Day* est composé de
 ---
 
 
+<a name="3---log-pour-les-exec-agent-et-price"></a>
 ## 3 - Log pour les *Exec*, *Agent* et *Price*
 
+<a name="31---où-interviennent-tils-"></a>
 ### 3.1 - Où interviennent t'ils ?
 
 
@@ -193,6 +224,7 @@ Pour plus d'information, se référer au document joint *"fixingEndPreopeningMet
 
 ---
 
+<a name="32-analyse-de-la-fonction-orderbookfixingeachcontinuous"></a>
 ### 3.2 Analyse de la fonction *OrderBook.fixingEachContinuous()*
 
 **Tout le traitement de la méthode se fait dans une boucle *for* dont voici les instructions de contrôle :**
@@ -239,12 +271,14 @@ for(
 ---
 
 
+<a name="33-analyse-de-la-fonction-orderbookfixingendpreopening"></a>
 ### 3.3 Analyse de la fonction *OrderBook.fixingEndPreopening()*
 
 Voir le document joint *"fixingEndPreopeningMethod.java"* qui est une version commentée et clarifiée de la méthode ***fixingEndPreopening()*** originale d'ATOM (clarifiée signifie renommage des variables "var1, var2, ..." en des noms plus significatifs).
 
 ---
 
+<a name="34---contenu-des-logs-exec-agent-et-price"></a>
 ### 3.4 - Contenu des logs *Exec*, *Agent* et *Price*
 
 * Exec
