@@ -1,25 +1,14 @@
 # Kibana
 
-*TODO*
-
 ## Requirements
 
-* Linux
+* Linux/Unix
 * At least Java 7
-* The command line wget
-* A running Elasticsearch instance 
+* A running ElasticSearch instance 
 
 ## How to install 
 
-Download the Kibana 4.3.1 tar:
-> ```ruby
-> wget https://download.elastic.co/kibana/kibana/kibana-4.3.1-linux-x64.tar.gz
-> ```
-
-Extract it:
-> ```ruby
-> tar -xvf kibana-4.3.1-linux-x64.tar.gz
-> ```
+[Download](https://www.elastic.co/downloads/kibana) a Kibana version compatible with your ElasticSearch version and extract it where you want to install it.
 
 ## How to run a Kibana
 
