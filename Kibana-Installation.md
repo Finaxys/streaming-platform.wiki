@@ -15,7 +15,7 @@ Further on, the environment variable $KIBANA_HOME will contain the path to the K
 ## How to run a Kibana
 
 > ```ruby
-> kibana-4.3.1-linux-x64/bin/kibana &
+> $KIBANA_HOME/bin/kibana &
 > ```
 
 Check the Kibana interface through: 
