@@ -17,3 +17,7 @@
 * [[ATOM Simulation Anatomy]]
 * [[Logs Semantics]]
 * [[Event-Time and Processing-Time in ATOM Simulation]]
+
+
+## AWS Compatibility
+* [[Amazon EMR Stack Versions]]
