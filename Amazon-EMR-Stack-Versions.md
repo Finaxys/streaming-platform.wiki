@@ -1,5 +1,5 @@
 |Component|Version|Description|
-|---|---|---|
+|---|---------------|---|
 |emr-ddb|4.1.0|Amazon DynamoDB connector for Hadoop ecosystem applications.|
 |emr-goodies|2.1.0|Extra convenience libraries for the Hadoop ecosystem.|
 |emr-kinesis|3.2.0|Amazon Kinesis connector for Hadoop ecosystem applications.|
