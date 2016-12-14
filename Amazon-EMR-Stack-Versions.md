@@ -1,3 +1,5 @@
+### Amazon Elastic Map Reduce version 5.2.0
+
 |Component|Version|Description|
 |---|---------------|---|
 |emr-ddb|4.1.0|Amazon DynamoDB connector for Hadoop ecosystem applications.|
