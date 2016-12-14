@@ -4,7 +4,7 @@
 | emr-goodies | 2.1.0 | Extra convenience libraries for the Hadoop ecosystem. |
 | emr-kinesis | 3.2.0 | Amazon Kinesis connector for Hadoop ecosystem applications. |
 | emr-s3-dist-cp | 2.4.0 | Distributed copy application optimized for Amazon S3. |
-| emrfs | 2.12.0  Amazon S3 connector for Hadoop ecosystem applications. |
+| emrfs | 2.12.0 | Amazon S3 connector for Hadoop ecosystem applications. |
 | flink-client | 1.1.3 | Apache Flink command line client scripts and applications. |
 | ganglia-monitor | 3.7.2 | Embedded Ganglia agent for Hadoop ecosystem applications along with the Ganglia monitoring agent. |
 | ganglia-metadata-collector | 3.7.2 | Ganglia metadata collector for aggregating metrics from Ganglia monitoring agents. |
