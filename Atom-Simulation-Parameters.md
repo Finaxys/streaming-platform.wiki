@@ -6,10 +6,10 @@ Those parameters are located in the [`config.properties`](https://github.com/Fin
 <!-- MarkdownTOC -->
 
 - [ATOM properties](#atom-properties)
-	- [Time related properties](#time-related-properties)
-	- [Agents properties](#agents-properties)
-	- [OrderBook \(symbols\) properties](#orderbook-symbols-properties)
-	- [Market makers properties](#market-makers-properties)
+    - [Time related properties](#time-related-properties)
+    - [Agents properties](#agents-properties)
+    - [OrderBook \(symbols\) properties](#orderbook-symbols-properties)
+    - [Market makers properties](#market-makers-properties)
 - [Kafka properties](#kafka-properties)
 
 <!-- /MarkdownTOC -->
@@ -37,7 +37,7 @@ Those parameters are located in the [`config.properties`](https://github.com/Fin
 
 | Property | Signification | Default value |
 |---|---|---|
-| atom.agents | Used to choose between anonymous agents or agents with names for the simulation. List of named agents is defined in the *symbols.agents.basic* property.| random |
+| atom.agents | Used to choose between anonymous agents (value=random) or agents with names (value=basic) for the simulation. List of named agents is defined in the *symbols.agents.basic* property.| random |
 | atom.agents.random | Number of anonymous agents to create if value of *atom.agents* property is defined to *random* | 100 |
 | symbols.agents.basic | The list of agent names to use if the property "atom-agents" is set to "basic" | Paul,...,Alain |
 | simul.agent.cash | Starting cash for agents | 1 |
