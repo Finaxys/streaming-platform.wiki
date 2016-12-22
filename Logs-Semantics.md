@@ -24,107 +24,99 @@ D'après l'analyse du fonctionnement interne d'ATOM (cf. [[Atom Simulation Anato
 ### 2.1 - Order
 
 * Order is an Abstract class and there is different types of Order
-     - **General Order** : The abstract class that gives general structure
-     - **CancelOrder** : Order to cancel another order
-     - **IcebergOrder** : Large order in terms of quantity hidden in small parts (small orders). See http://www.investopedia.com/terms/i/icebergorder.asp
-     - **LimitOrder** : Buy or sell at a specified price or better
-     - **MarketOrder** : Buy or sell immediately at the best available current price
-     - **UpdateOrder** : Allows to update the quantity of an existing order
+     - **General Order**: The abstract class that gives general structure
+     - **CancelOrder**: Order to cancel another order
+     - **IcebergOrder**: Large order in terms of quantity hidden in small parts (small orders). See http://www.investopedia.com/terms/i/icebergorder.asp
+     - **LimitOrder**: Buy or sell at a specified price or better
+     - **MarketOrder**: Buy or sell immediately at the best available current price
+     - **UpdateOrder**: Allows to update the quantity of an existing order
 
-* Semantic of Orders logs :
-     - **General Order** : `"Order";obName;senderName;extId;type`
-     - **CancelOrder** : `"Order";obName;senderName;extId;type;extIdToKill`
-     - **IcebergOrder** : `"Order";obName;senderName;extId;type;dir;price;part;initQuty;valid`
-     - **LimitOrder** : `"Order";obName;senderName;extId;type;dir;price;quty;valid`
-     - **MarketOrder** : `"Order";obName;senderName;extId;type;dir;quty;valid`
-     - **MarketOrder** : `"Order";obName;senderName;extId;type;extIdToUpdate`
+* Semantic of Orders logs:
+     - **General Order**: `"Order";obName;senderName;extId;type`
+     - **CancelOrder**: `"Order";obName;senderName;extId;type;extIdToKill`
+     - **IcebergOrder**: `"Order";obName;senderName;extId;type;dir;price;part;initQuty;valid`
+     - **LimitOrder**: `"Order";obName;senderName;extId;type;dir;price;quty;valid`
+     - **MarketOrder**: `"Order";obName;senderName;extId;type;dir;quty;valid`
+     - **MarketOrder**: `"Order";obName;senderName;extId;type;extIdToUpdate`
 
 * Log field explanation
-     - **Order** : The log type (here 'Order')
-     - **obName** : Order book name (=symbol)
-     - **senderName** : The name of the Agent that send the order, "UNKNOWN" by default
-     - **extId** : Order ID (used to cancel or updated it, for instance)
-     - **extIdToKill** : ID of the order to kill for a CancelOrder
-     - **extIdToUpdate** : ID of the order to update for an UpdateOrder
-     - **type** : Order type (L=LimitOrder, C=CancelOrder, I=IcebergOrder, M=MarketOrder, U=UpdateOrder)
-     - **dir** : Order direction (A=ASK (selling) and B=BUY (buying))
-     - **part** : For IcebergOrder, the quantity of smaller orders to send to complete the all IcebergOrder
-     - **initQuty** : For IcebergOrder, the initial quantity of the order
-     - **quty** : Quantity to sell/buy
-     - **valid** : Order validity
+     - **Order**: The log type (here 'Order')
+     - **obName**: Order book name (=symbol)
+     - **senderName**: The name of the Agent that send the order, "UNKNOWN" by default
+     - **extId**: Order ID (used to cancel or updated it, for instance)
+     - **extIdToKill**: ID of the order to kill for a CancelOrder
+     - **extIdToUpdate**: ID of the order to update for an UpdateOrder
+     - **type**: Order type (L=LimitOrder, C=CancelOrder, I=IcebergOrder, M=MarketOrder, U=UpdateOrder)
+     - **dir**: Order direction (A=ASK (selling) and B=BUY (buying))
+     - **part**: For IcebergOrder, the quantity of smaller orders to send to complete the all IcebergOrder
+     - **initQuty**: For IcebergOrder, the initial quantity of the order
+     - **quty**: Quantity to sell/buy
+     - **valid**: Order validity
 
-**"Order; obName; sender; extId; type; dir; price; quty; valid"**
 
-* **Order** : Type de ligne courante, ici "Order"
-* **obName** : Le nom de l'OrderBook, c'est à dire du symbole
-* **sender** : Agent responsable de l'émission de l'ordre
-* **extId** : Identifiant de l'ordre, utilisé par exemple pour supprimer ou mettre à jour un ordre
-* **type** : nature de l'ordre(L=LimitOrder, C=CancelOrder, I=IcebergOrder, M=MarketOrder, U=UpdateOrder)
-* **dir** : direction de l'ordre (A=ASK (selling) and B=BUY (buying))
-* **quty** : quantité que l'agent choisit d'acheter/vendre
-* **valid** : validité de l'ordre
 
 ### 2.2 - Exec
 
-**"Exec; agentSenderName-orderExtId"**
+`"Exec";agentSenderName;orderExtId`
 
-* **Exec** : Type de ligne courante, ici "Exec"
-* **agentSenderName**-orderExtId : nom de l'agent qui a envoyé l'ordre et id de l'ordre
+* **Exec**: The log type (here "Exec")
+* **agentSenderName**: name of the Agent that send the order
+* **orderExtId**: Order ID
 
 
 ### 2.3 - Agent
 
-**"Agent; name; cash; obName; nbInvest; lastFixedPrice"**
+`"Agent";name;cash;obName;nbInvest;lastFixedPrice`
 
-* **Agent** : Type de ligne courante, ici "Agent"
-* **name** : nom de l'Agent
-* **cash** : le cash de l'agent
-* **obName** : l'OrderBook qui vient d'être modifié (log Agent = match de deux ordres ask-bid)
-* **nbInvest** : quantité de l'order book donné possédée par l'Agent
-* **lastFixedPrice** : dernier prix fixé pour l'order book
+* **Agent**: The log type (here "Agent")
+* **name**: Name of the Agent
+* **cash**: Amount of the agent cash
+* **obName**: OrderBook name
+* **nbInvest**: Quantity of the OrderBook owned by the Agent
+* **lastFixedPrice**: Last fixed price for the OrderBook
 
 
 
 ### 2.4 - Price
 
-**"Price; obName; price; executedQuty; dir; order1; order2; bestask; bestbid"**
+`"Price";obName;price;executedQuty;dir;extId1;extId2;bestaskPrice;bestbidPrice`
 
-* **Price** : Type de ligne courante, ici "Price"
-* **obName** : l'OrderBook qui vient d'être modifié (log Price = match de deux ordres ask-bid)
-* **price** : le prix généré par le match de deux ordres
-* **executedQuty** : la quantité échangée
-* **dir** : direction générée par le prix
-* **order1** : identifiant de l'ordre générant le prix
-* **order2** : identifiant de l'ordre qui match avec le premier ordre
-* **bestask** : le meilleur prix actuel d'achat
-* **bestbid** : le meilleur prix actuel de vente
+* **Price**: The log type (here "Price")
+* **obName**: OrderBook name
+* **price**: the price generated by the match of the two orders
+* **executedQuty**: quantity exchanged
+* **dir**: direction generated by the price
+* **extId1**: order ID that is at the source of the price
+* **extId2**: orderId of the pending order matching the order extId1
+* **bestaskPrice**: best current buy price
+* **bestbidPrice**: best current sell price
 
 
 
 ### 2.5 - Tick
 
-**"Tick; numTick; obName; bestask; bestbid; lastPrice"**
+`"Tick";numTick;obName;bestAskPrice;bestBidPrice;lastPrice`
 
-* **Tick** : Type de ligne courante, ici "Tick"
-* **numTick** : le numéro du Tick actuel dans la période
-* **obName** : le nom de l'order book
-* **bestask** : meilleur prix d'achat pour l'order book donné
-* **bestbid** : meilleur prix de vente pour l'order book donné
-* **lastPrice** : dernier prix fixé pour l'order book donné
+* **Tick**: The log type (here "Tick")
+* **numTick**: the tick number in the current period of the day
+* **obName**: the OrderBook name
+* **bestAskPrice**: best buy price for the OrderBook
+* **bestBidPrice**: best sell price for the OrderBook
+* **lastPrice**: last fixed price for the OrderBook
 
 
 ### 2.6 - Day
 
-**"Day; NumDay; obName; FirstfixedPrice; LowestPrice; HighestPrice; lastFixedPrice; nbPricesFixed"**
+`"Day";numDay;obName;firstFixedPrice;lowestPrice;highestPrice;lastFixedPrice;nbTotalFixedPrice`
 
-* **Day** : Type de ligne courante, ici "Day"
-* **NumDay** : le numéro du jour (0 pour le premier jour)
-* **obName** : le nom de l'order book
-* **FirstfixedPrice** : premier prix fixé
-* **LowestPrice** : prix le plus bas de la journée
-* **HighestPrice** : prix le plus haut de la journée
-* **lastFixedPrice** : dernier prix fixé
-* **nbPricesFixed** : nombre de prix fixés
+* **Day**: The log type (here "Day")
+* **numDay**: the current day number in the simulation
+* **obName**: the OrderBook name
+* **firstFixedPrice**: the first price fixed during the day
+* **lowestPrice**: the lowest price of the day
+* **highestPrice**: the highest price of the day
+* **lastFixedPrice**: the last price fixed during the day
+* **nbTotalFixedPrice**: the total number of prices fixed
 
 
 
