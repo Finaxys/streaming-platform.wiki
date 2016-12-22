@@ -57,7 +57,9 @@ D'après l'analyse du fonctionnement interne d'ATOM (cf. [[Atom Simulation Anato
 
 ### 2.2 - Exec
 
-`"Exec";agentSenderName;orderExtId`
+```
+"Exec";agentSenderName;orderExtId
+```
 
 * **Exec**: The log type (here "Exec")
 * **agentSenderName**: name of the Agent that send the order
@@ -66,7 +68,9 @@ D'après l'analyse du fonctionnement interne d'ATOM (cf. [[Atom Simulation Anato
 
 ### 2.3 - Agent
 
-`"Agent";name;cash;obName;nbInvest;lastFixedPrice`
+```
+"Agent";name;cash;obName;nbInvest;lastFixedPrice
+```
 
 * **Agent**: The log type (here "Agent")
 * **name**: Name of the Agent
@@ -79,7 +83,9 @@ D'après l'analyse du fonctionnement interne d'ATOM (cf. [[Atom Simulation Anato
 
 ### 2.4 - Price
 
-`"Price";obName;price;executedQuty;dir;extId1;extId2;bestaskPrice;bestbidPrice`
+```
+"Price";obName;price;executedQuty;dir;extId1;extId2;bestaskPrice;bestbidPrice
+```
 
 * **Price**: The log type (here "Price")
 * **obName**: OrderBook name
@@ -95,7 +101,9 @@ D'après l'analyse du fonctionnement interne d'ATOM (cf. [[Atom Simulation Anato
 
 ### 2.5 - Tick
 
-`"Tick";numTick;obName;bestAskPrice;bestBidPrice;lastPrice`
+```
+"Tick";numTick;obName;bestAskPrice;bestBidPrice;lastPrice
+```
 
 * **Tick**: The log type (here "Tick")
 * **numTick**: the tick number in the current period of the day
@@ -107,7 +115,9 @@ D'après l'analyse du fonctionnement interne d'ATOM (cf. [[Atom Simulation Anato
 
 ### 2.6 - Day
 
-`"Day";numDay;obName;firstFixedPrice;lowestPrice;highestPrice;lastFixedPrice;nbTotalFixedPrice`
+```
+"Day";numDay;obName;firstFixedPrice;lowestPrice;highestPrice;lastFixedPrice;nbTotalFixedPrice
+```
 
 * **Day**: The log type (here "Day")
 * **numDay**: the current day number in the simulation
