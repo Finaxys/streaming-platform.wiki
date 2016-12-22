@@ -1,16 +1,3 @@
-
-
-
-* [1 - Timeline des logs au cours d'une simulation](#1---timeline-des-logs-au-cours-dune-simulation)
-* [2 - Anatomie des différents logs](#2---anatomie-des-différents-logs)
-    * [2.1 - Order](#21---order)
-    * [2.2 - Tick](#22---tick)
-    * [2.3 - Day](#23---day)
-    * [2.4 - Exec](#24---exec)
-    * [2.5 - Agent](#25---agent)
-    * [2.6 - Price](#26---price)
-
-<a name="1---timeline-des-logs-au-cours-dune-simulation"></a>
 ## 1 - Timeline des logs au cours d'une simulation
 
 D'après l'analyse du fonctionnement interne d'ATOM (cf. [[Atom Simulation Anatomy]]), voici un schéma permettant de résumer la timeline des logs d'ATOM au cours de la simulation avec une journée de type ouverture-journée-fermeture.
@@ -32,11 +19,51 @@ D'après l'analyse du fonctionnement interne d'ATOM (cf. [[Atom Simulation Anato
     * Il y a un log de Day pour chaque OrderBook de la simulation
 
 
-<a name="2---anatomie-des-différents-logs"></a>
 ## 2 - Anatomie des différents logs
 
-<a name="21---order"></a>
 ### 2.1 - Order
+
+* Order is an Abstract class and there is different types of Order
+     - General Order  
+     The abstract class that gives general structure
+     - CancelOrder  
+     Order to cancel another order
+     - IcebergOrder  
+     Large order in terms of quantity hidden in small parts (small orders). See http://www.investopedia.com/terms/i/icebergorder.asp
+     - LimitOrder  
+     Buy or sell at a specified price or better
+     - MarketOrder  
+     Buy or sell immediately at the best available current price
+     - UpdateOrder  
+     Allows to update the quantity of an existing order
+
+* Semantic of Orders logs :
+     - General Order  
+     `"Order";obName;senderName;extId;type`
+     - CancelOrder  
+     `"Order";obName;senderName;extId;type;extIdToKill`
+     - IcebergOrder  
+     `"Order";obName;senderName;extId;type;dir;price;part;initQuty;valid`
+     - LimitOrder  
+     `"Order";obName;senderName;extId;type;dir;price;quty;valid`
+     - MarketOrder  
+     `"Order";obName;senderName;extId;type;dir;quty;valid`
+     - MarketOrder  
+     `"Order";obName;senderName;extId;type;extIdToUpdate`
+
+* Log field explanation
+     - Order : The log type (here 'Order')
+     - obName : Order book name (=symbol)
+     - senderName : The name of the Agent that send the order, "UNKNOWN" by default
+     - extId : Order ID (used to cancel or updated it, for instance)
+     - extIdToKill : ID of the order to kill for a CancelOrder
+     - extIdToUpdate : ID of the order to update for an UpdateOrder
+     - type : Order type (L=LimitOrder, C=CancelOrder, I=IcebergOrder, M=MarketOrder, U=UpdateOrder)
+     - dir : Order direction (A=ASK (selling) and B=BUY (buying))
+     - part : For IcebergOrder, the quantity of smaller orders to send to complete the all IcebergOrder
+     - initQuty : For IcebergOrder, the initial quantity of the order
+     - quty : Quantity to sell/buy
+     - valid : Order validity
 
 **"Order; obName; sender; extId; type; dir; price; quty; valid"**
 
@@ -49,8 +76,44 @@ D'après l'analyse du fonctionnement interne d'ATOM (cf. [[Atom Simulation Anato
 * **quty** : quantité que l'agent choisit d'acheter/vendre
 * **valid** : validité de l'ordre
 
-<a name="22---tick"></a>
-### 2.2 - Tick
+### 2.2 - Exec
+
+**"Exec; agentSenderName-orderExtId"**
+
+* **Exec** : Type de ligne courante, ici "Exec"
+* **agentSenderName**-orderExtId : nom de l'agent qui a envoyé l'ordre et id de l'ordre
+
+
+### 2.3 - Agent
+
+**"Agent; name; cash; obName; nbInvest; lastFixedPrice"**
+
+* **Agent** : Type de ligne courante, ici "Agent"
+* **name** : nom de l'Agent
+* **cash** : le cash de l'agent
+* **obName** : l'OrderBook qui vient d'être modifié (log Agent = match de deux ordres ask-bid)
+* **nbInvest** : quantité de l'order book donné possédée par l'Agent
+* **lastFixedPrice** : dernier prix fixé pour l'order book
+
+
+
+### 2.4 - Price
+
+**"Price; obName; price; executedQuty; dir; order1; order2; bestask; bestbid"**
+
+* **Price** : Type de ligne courante, ici "Price"
+* **obName** : l'OrderBook qui vient d'être modifié (log Price = match de deux ordres ask-bid)
+* **price** : le prix généré par le match de deux ordres
+* **executedQuty** : la quantité échangée
+* **dir** : direction générée par le prix
+* **order1** : identifiant de l'ordre générant le prix
+* **order2** : identifiant de l'ordre qui match avec le premier ordre
+* **bestask** : le meilleur prix actuel d'achat
+* **bestbid** : le meilleur prix actuel de vente
+
+
+
+### 2.5 - Tick
 
 **"Tick; numTick; obName; bestask; bestbid; lastPrice"**
 
@@ -62,8 +125,7 @@ D'après l'analyse du fonctionnement interne d'ATOM (cf. [[Atom Simulation Anato
 * **lastPrice** : dernier prix fixé pour l'order book donné
 
 
-<a name="23---day"></a>
-### 2.3 - Day
+### 2.6 - Day
 
 **"Day; NumDay; obName; FirstfixedPrice; LowestPrice; HighestPrice; lastFixedPrice; nbPricesFixed"**
 
@@ -77,38 +139,5 @@ D'après l'analyse du fonctionnement interne d'ATOM (cf. [[Atom Simulation Anato
 * **nbPricesFixed** : nombre de prix fixés
 
 
-<a name="24---exec"></a>
-### 2.4 - Exec
-
-**"Exec; agentSenderName-orderExtId"**
-
-* **Exec** : Type de ligne courante, ici "Exec"
-* **agentSenderName**-orderExtId : nom de l'agent qui a envoyé l'ordre et id de l'ordre
 
 
-<a name="25---agent"></a>
-### 2.5 - Agent
-
-**"Agent; name; cash; obName; nbInvest; lastFixedPrice"**
-
-* **Agent** : Type de ligne courante, ici "Agent"
-* **name** : nom de l'Agent
-* **cash** : le cash de l'agent
-* **obName** : l'OrderBook qui vient d'être modifié (log Agent = match de deux ordres ask-bid)
-* **nbInvest** : quantité de l'order book donné possédée par l'Agent
-* **lastFixedPrice** : dernier prix fixé pour l'order book
-
-<a name="26---price"></a>
-### 2.6 - Price
-
-**"Price; obName; price; executedQuty; dir; order1; order2; bestask; bestbid"**
-
-* **Price** : Type de ligne courante, ici "Price"
-* **obName** : l'OrderBook qui vient d'être modifié (log Price = match de deux ordres ask-bid)
-* **price** : le prix généré par le match de deux ordres
-* **executedQuty** : la quantité échangée
-* **dir** : direction générée par le prix
-* **order1** : identifiant de l'ordre générant le prix
-* **order2** : identifiant de l'ordre qui match avec le premier ordre
-* **bestask** : le meilleur prix actuel d'achat
-* **bestbid** : le meilleur prix actuel de vente
