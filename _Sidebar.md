@@ -15,7 +15,7 @@
 * [[Order-driven markets concepts in ATOM]]
 * [[ATOM Simulation Parameters]]
 * [[ATOM Simulation Anatomy]]
-* [[Logs Semantics]]
+* [[ATOM Logs Semantics]]
 * [[Event-Time and Processing-Time in ATOM Simulation]]
 
 
