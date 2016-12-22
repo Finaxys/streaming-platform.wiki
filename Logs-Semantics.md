@@ -24,46 +24,34 @@ D'après l'analyse du fonctionnement interne d'ATOM (cf. [[Atom Simulation Anato
 ### 2.1 - Order
 
 * Order is an Abstract class and there is different types of Order
-     - General Order  
-     The abstract class that gives general structure
-     - CancelOrder  
-     Order to cancel another order
-     - IcebergOrder  
-     Large order in terms of quantity hidden in small parts (small orders). See http://www.investopedia.com/terms/i/icebergorder.asp
-     - LimitOrder  
-     Buy or sell at a specified price or better
-     - MarketOrder  
-     Buy or sell immediately at the best available current price
-     - UpdateOrder  
-     Allows to update the quantity of an existing order
+     - **General Order** : The abstract class that gives general structure
+     - **CancelOrder** : Order to cancel another order
+     - **IcebergOrder** : Large order in terms of quantity hidden in small parts (small orders). See http://www.investopedia.com/terms/i/icebergorder.asp
+     - **LimitOrder** : Buy or sell at a specified price or better
+     - **MarketOrder** : Buy or sell immediately at the best available current price
+     - **UpdateOrder** : Allows to update the quantity of an existing order
 
 * Semantic of Orders logs :
-     - General Order  
-     `"Order";obName;senderName;extId;type`
-     - CancelOrder  
-     `"Order";obName;senderName;extId;type;extIdToKill`
-     - IcebergOrder  
-     `"Order";obName;senderName;extId;type;dir;price;part;initQuty;valid`
-     - LimitOrder  
-     `"Order";obName;senderName;extId;type;dir;price;quty;valid`
-     - MarketOrder  
-     `"Order";obName;senderName;extId;type;dir;quty;valid`
-     - MarketOrder  
-     `"Order";obName;senderName;extId;type;extIdToUpdate`
+     - **General Order** : `"Order";obName;senderName;extId;type`
+     - **CancelOrder** : `"Order";obName;senderName;extId;type;extIdToKill`
+     - **IcebergOrder** : `"Order";obName;senderName;extId;type;dir;price;part;initQuty;valid`
+     - **LimitOrder** : `"Order";obName;senderName;extId;type;dir;price;quty;valid`
+     - **MarketOrder** : `"Order";obName;senderName;extId;type;dir;quty;valid`
+     - **MarketOrder** : `"Order";obName;senderName;extId;type;extIdToUpdate`
 
 * Log field explanation
-     - Order : The log type (here 'Order')
-     - obName : Order book name (=symbol)
-     - senderName : The name of the Agent that send the order, "UNKNOWN" by default
-     - extId : Order ID (used to cancel or updated it, for instance)
-     - extIdToKill : ID of the order to kill for a CancelOrder
-     - extIdToUpdate : ID of the order to update for an UpdateOrder
-     - type : Order type (L=LimitOrder, C=CancelOrder, I=IcebergOrder, M=MarketOrder, U=UpdateOrder)
-     - dir : Order direction (A=ASK (selling) and B=BUY (buying))
-     - part : For IcebergOrder, the quantity of smaller orders to send to complete the all IcebergOrder
-     - initQuty : For IcebergOrder, the initial quantity of the order
-     - quty : Quantity to sell/buy
-     - valid : Order validity
+     - **Order** : The log type (here 'Order')
+     - **obName** : Order book name (=symbol)
+     - **senderName** : The name of the Agent that send the order, "UNKNOWN" by default
+     - **extId** : Order ID (used to cancel or updated it, for instance)
+     - **extIdToKill** : ID of the order to kill for a CancelOrder
+     - **extIdToUpdate** : ID of the order to update for an UpdateOrder
+     - **type** : Order type (L=LimitOrder, C=CancelOrder, I=IcebergOrder, M=MarketOrder, U=UpdateOrder)
+     - **dir** : Order direction (A=ASK (selling) and B=BUY (buying))
+     - **part** : For IcebergOrder, the quantity of smaller orders to send to complete the all IcebergOrder
+     - **initQuty** : For IcebergOrder, the initial quantity of the order
+     - **quty** : Quantity to sell/buy
+     - **valid** : Order validity
 
 **"Order; obName; sender; extId; type; dir; price; quty; valid"**
 
