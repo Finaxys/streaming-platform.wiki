@@ -27,7 +27,9 @@ Nous appelerons ce programme "Streaming as a Service"
 
 ## Streaming as a Service
 
-Les 3 sujets sont abordés de façon parallèle et de manière itérative afin d'avoir un cas concret à mettre en oeuvre un cas concret sur l'ensemble de la chaine.
+Les 3 sujets sont abordés de façon parallèle et de manière itérative afin d'avoir un cas concret à mettre en oeuvre sur l'ensemble de la chaine.
+
+Le projet doit durer 4 mois environ, le dernier mois devant servir de capitalisation et partage des connaissances au travers des démos et des ateliers.
 
 Il est demandé de réaliser le projet par "sprint" scrum de 3 semaines à la fin desquels un ensemble de livrables cohérents et démontrables seront présentés. Ce projet ne se fait pas dans un cadre "expérimental", il est bien demandé de faire un travail professionnel, bien pensé, utilisable par des collègues sur de vrais projets clients. La seule incertitude dans ce cadre est l'usage de kubernetes pour le déploiement des composants Kafka et Flink en lieu est place d'une distribution hadoop. Mais cette fonctionnalité est proposée par les éditeurs des solutions cibles (dataArtistans ou Confluent). 
 
