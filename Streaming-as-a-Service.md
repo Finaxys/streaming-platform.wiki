@@ -51,7 +51,7 @@ Le projet s'organisera de la façon suivante:
 * 1 mois - Montée en compétence sur les bons principes de développement (code quality, DevOps) 
 --> phase d'incubation Finaxys Accademy
 --> il est attendu à ce que le data engineer à la fin de cette phase, ai acquis les compétences d'agilité (notamment Scrum), une culture crafteuse, les bons principes de développement (clean code, TDD, refactoring, SOLID, YAGNI, DRY, KISS, etc..), CI/CD et DevOps
-* 2-3 semaines de montée en compétence spécifique (1 mois maximum) avec des mises en pratique / compréhension des enjeux du projet / construction du plan de l'étude
+** 2-3 semaines de montée en compétence spécifique (1 mois maximum) avec des mises en pratique / compréhension des enjeux du projet / construction du plan de l'étude
  * montée en compétence sur l'architecture kappa
 --> voir référence a lire (Kafka - Jay Kreps - Kafka, Martin Kleppmann - kappa, Tyler Akidau - Apache Beam, Stephan Ewen - Flink)
 --> lire les REX de nos projets Big DAta (Flink, AMF, AWS, ...)
