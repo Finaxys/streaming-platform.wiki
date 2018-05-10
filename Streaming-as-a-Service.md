@@ -31,9 +31,9 @@ Les 3 sujets sont abordés de façon parallèle et de manière itérative afin d
 
 Le projet doit durer 4 mois environ, le dernier mois devant servir de capitalisation et partage des connaissances au travers des démos et des ateliers.
 
-Il est demandé de réaliser le projet par "sprint" scrum de 3 semaines à la fin desquels un ensemble de livrables cohérents et démontrables seront présentés. Ce projet ne se fait pas dans un cadre "expérimental", il est bien demandé de faire un travail professionnel, bien pensé, utilisable par des collègues sur de vrais projets clients. La seule incertitude dans ce cadre est l'usage de kubernetes pour le déploiement des composants Kafka et Flink en lieu est place d'une distribution hadoop. Mais cette fonctionnalité est proposée par les éditeurs des solutions cibles (dataArtistans ou Confluent). 
+Il est demandé de réaliser le projet par "sprint" scrum de 3 semaines à la fin desquels un ensemble de livrables cohérents et démontrables seront présentés. Ce projet ne se fait pas dans un cadre "expérimental", il est bien demandé de faire un travail professionnel, bien pensé, utilisable par des collègues sur de vrais projets clients. La seule incertitude dans ce cadre est l'usage de kubernetes pour le déploiement des composants comme Kafka ou Flink en lieu est place d'une distribution Hadoop. Mais cette fonctionnalité est proposée par les éditeurs des solutions sus-citées (dataArtistans ou Confluent). 
 
-Il est demandé aux personnes réalisant ce projet de se rapprocher des experts de ces domaines, souvent anciens de la Finaxys Accademy (Mehdi, Slim, Rafik, Moncef, Jérôme, Anais, Ines, etc...) ou leader technique (Amjad, Thomas, Mohamed, Erwan, ...) afin d'éviter des travaux ou des errances inutiles. 
+Il est demandé aux personnes réalisant ce projet de se rapprocher des experts de ces domaines, souvent anciens de la Finaxys Accademy (Mehdi, Slim, Rafik, Moncef, Jérôme, Anais, Ines, etc...) ou leaders technique (Amjad, Thomas, Mohamed, Erwan, ...) afin d'éviter des travaux ou des errances inutiles. 
 
 A noter qu'un projet parallèle est en cours de réalisation au sein du Lab sur la gestion des workflows métiers des data pipeline.
 
