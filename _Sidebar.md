@@ -1,5 +1,8 @@
 ## [[Home]]
 
+## Platform v2
+* [[Streaming-as-a-Service]]
+
 ## Install Instructions
 * [[Kafka-Cluster-Installation]]
 * [[HBase-Installation]]
