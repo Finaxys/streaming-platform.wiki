@@ -51,49 +51,48 @@ Le projet s'organisera de la façon suivante:
 * 1 mois - Montée en compétence sur les bons principes de développement (code quality, DevOps) 
 --> phase d'incubation Finaxys Accademy
 --> il est attendu à ce que le data engineer à la fin de cette phase, ai acquis les compétences d'agilité (notamment Scrum), une culture crafteuse, les bons principes de développement (clean code, TDD, refactoring, SOLID, YAGNI, DRY, KISS, etc..), CI/CD et DevOps
-** 2-3 semaines de montée en compétence spécifique (1 mois maximum) avec des mises en pratique / compréhension des enjeux du projet / construction du plan de l'étude
- * montée en compétence sur l'architecture kappa
+* 2-3 semaines de montée en compétence spécifique (1 mois maximum) avec des mises en pratique / compréhension des enjeux du projet / construction du plan de l'étude incluant:
+ + montée en compétence sur l'architecture kappa
 --> voir référence a lire (Kafka - Jay Kreps - Kafka, Martin Kleppmann - kappa, Tyler Akidau - Apache Beam, Stephan Ewen - Flink)
---> lire les REX de nos projets Big DAta (Flink, AMF, AWS, ...)
+--> lire les REX de nos projets Big DAta (Flink, AMF, AWS, ...) + reprise du code et les executer
 --> Voir les supports de formation Big Data de Finaxys (niveau débutant et avancée)
 --> Livres obligatoires
  --  I <3 Log
  -- Making Sense of Stream Processing
---> Livre very nice too read (must read in data engineer life)
+--> Livre recommandé (must read in data engineer life)
  -- HBase in Action
  -- Designing Data Intensive Applications
  -- High Performance Spark
  -- Hadoop Definitive Guilde
  -- Stream processing with apache Flink
-* Montée en compétence/Autoformation sur les technologies Big Data: Zookeeper, Kafka, Akka, Flink, Elastic (serving layer), Kibana (dashboard) / Note : HBase/Spark/Apache Camel pourront être intégrés dans un 2nd temps selon l'avancée du projet.
---> possibilité de prendre en main via hadoop-tutoriel / streaming-platform
-* Etude rapide des plateformes daPlatform et kafka Operator pour voir les possibilités d'intégration de ces outils à kubernetes
-* Montée en compétence sur les technologies DevOps : kubernetes / DC-OS / Marathon
-* Montée en compétence sur les technologies CI/CD si encore nécessaire (GitHub, Jenkins, Nexus, Maven, Ansible, HADeploy...)
-* Montée en compétence sur le mode de fonctionnement d'Atom (simulateur de données financière)
-* Montée en compétence et reprise des précédents projets de la communauté (Flink - Demo AMF - streaming platform - hadoop tutorial)
-* Prise en main du minibig ou se fera le projet
-* Echange régulierement avec les sachants de Finaxys (tribu big data/cdev) pour maitriser les outils, faire les bons choix et valider les hypothèses
-* constitution des traitements (transformation) à mettre en oeuvre et des rapports (dashboard) de visualisation (reprendre projets précédents)
-
++ Montée en compétence/Autoformation sur les technologies Big Data: Zookeeper, Kafka, Akka, Flink, Elastic (serving layer), Kibana (dashboard) / Note : HBase/Spark/Apache Camel pourront être intégrés dans un 2nd temps selon l'avancée du projet.
+--> possibilité de prendre en main certains composant via hadoop-tutoriel / streaming-platform
++ Etude rapide des plateformes daPlatform et kafka Operator pour voir les possibilités d'intégration de ces outils à kubernetes
++ Montée en compétence sur les technologies DevOps : kubernetes / DC-OS / Marathon
++ Montée en compétence sur les technologies CI/CD si encore nécessaire (GitHub, Jenkins, Nexus, Maven, Ansible, HADeploy...)
++ Montée en compétence sur le mode de fonctionnement d'Atom (simulateur de données financière)
++ Montée en compétence et reprise des précédents projets de la communauté (Flink - Demo AMF - streaming platform - hadoop tutorial)
++ Prise en main du minibig ou se fera le projet
++ Echange régulierement avec les sachants de Finaxys (tribu big data/cdev) pour maitriser les outils, faire les bons choix et valider les hypothèses
++ réflexion et constitution des traitements de données (transformation) à mettre en oeuvre et des rapports (dashboard) de visualisation (reprendre projets précédents) - reprendre projet précédent 
++ bien penser la décomposition data pipeline / spécifique métier (voir ce qui a été fait à l'AMF + réflexion avec sachant Big Data)
 
 Une fois les outils et les enjeux compris et maîtrisé, un plan projet itératif sera proposé et validé par les responsables du projet (Pierre / Mehdi / Amjad). Les livrables intérmédiaires et finaux devront être clairement identifiés et justifiés.
 
 
+### Sources:
 
-Sources:
-
-Finaxys Streaming Platform
+**Finaxys Streaming Platform**
 https://github.com/Finaxys/streaming-platform/
 
-Hadoop Tutorial
+**Hadoop Tutorial**
 https://github.com/Finaxys/hadoop-tutorial/wiki
 
-RoadMap
+**RoadMap**
 https://github.com/Finaxys/hadoop-tutorial/wiki/RoadMap
 
 
-Références:
+### Références:
 
 Kappa architecture / Fast Data
 Questioning the Lambda Architecture (Jay Kreps – Confluent)
