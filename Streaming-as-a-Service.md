@@ -2,7 +2,7 @@ Un nouveau départ - Streaming as a Service
 
 De 2013 à 2015, le Lab de Finaxys a su se positionner comme référence du Big Data en finance de marché en identifiant et évaluant sans relache le meilleur des technologies émergentes dans le contexte bien particulier de nos clients. Hadoop, HBase, Spark, Kafka, Flink, Elastic et bien d'autres frameworks open-source ont été, chacun leur tour, passés au crible de nos tests construits autour de cas d'usage métiers.
 
-Ce travail a permis de construire une communauté Big Data vibrante, de créer une base de connaissance partagée sur le wiki Finaxys et des démonstrateurs technologiques sous github. Ses études nous ont également permis de valider nos convictions sur les architectures à mettre en oeuvre (streaming/event-driven/kappa). 
+Ce travail a permis de construire une communauté Big Data vibrante, de créer une base de connaissance partagée sur le wiki Finaxys et des démonstrateurs technologiques sous github. Ses études nous ont également permis de valider nos convictions sur les architectures Big Data à mettre en oeuvre (streaming/event-driven/kappa). 
 
 Cette recherche a été la fondation de nos succès des deux dernières années (2016-2017) avec de belles réussites pour les projets majeurs de nos clients et ainsi démontrent la pertinance de nos choix et de nos méthodes. Kafka comme source de données primaires d'événéments et leur traitement au fil de l'eau avec Spark ou Flink pour réaliser des analyses complexes de la donnée. 
 
