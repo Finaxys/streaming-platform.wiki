@@ -1,4 +1,6 @@
-Un nouveau départ - Streaming as a Service
+# Un nouveau départ
+
+## Contexte
 
 De 2013 à 2015, le Lab de Finaxys a su se positionner comme référence du Big Data en finance de marché en identifiant et évaluant sans relache le meilleur des technologies émergentes dans le contexte bien particulier de nos clients. Hadoop, HBase, Spark, Kafka, Flink, Akka, Camel, Elastic et bien d'autres frameworks open-source ont été, chacun leur tour, passés au crible de nos tests construits autour de cas d'usage métiers.
 
@@ -22,6 +24,8 @@ Pour ce nouveau départ, 3 axes vont être addressés:
 * Réarchitecture de l'application démo streaming-platform (data-pipeline) sur une architecture 100% kappa / Streaming
 
 Nous appelerons ce programme "Streaming as a Service"
+
+## Streaming as a Service
 
 Les 3 sujets sont abordés de façon parallèle et de manière itérative afin d'avoir un cas concret à mettre en oeuvre un cas concret sur l'ensemble de la chaine.
 
