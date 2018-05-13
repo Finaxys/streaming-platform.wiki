@@ -83,12 +83,14 @@ Une fois les outils et les enjeux compris et maîtrisé, un plan projet itérati
 
 **Finaxys Streaming Platform**
 https://github.com/Finaxys/streaming-platform/
+https://drive.google.com/open?id=1yvHGatdXgaBU0PZLzQNEiz2I9Hq_20CH
 
 **Hadoop Tutorial**
 https://github.com/Finaxys/hadoop-tutorial/wiki
 
 **AMF ICY POC**
 https://github.com/Finaxys/amf-icy-poc
+https://drive.google.com/drive/folders/1ZW0zvmprau9h_gTflJ10MSDj6MCds2lA?usp=sharing
 
 **CACIB POC Big Data**
 https://github.com/Finaxys/Poc-Big-Data-CACIB
@@ -111,6 +113,7 @@ https://drive.google.com/open?id=0B0rbIHmianecT0pSemhjZmxoN1k
 
 **Flink - dataArtisans Training**
 http://training.data-artisans.com
+Flink meetup @ Finaxys https://drive.google.com/open?id=1s3TAaobhG3VDICF189qdQmSz41WTvcHA
 
 **Confluent Training (slides)**
 https://drive.google.com/drive/folders/1ZW0zvmprau9h_gTflJ10MSDj6MCds2lA?usp=sharing
