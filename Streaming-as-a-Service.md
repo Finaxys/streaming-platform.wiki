@@ -1,9 +1,5 @@
 # Un nouveau départ
 
-* TEst
-  * Test 2
-    * TEst 3
-
 ## Contexte
 
 De 2013 à 2015, le Lab de Finaxys a su se positionner comme référence du Big Data en finance de marché en identifiant et évaluant sans relache le meilleur des technologies émergentes dans le contexte bien particulier de nos clients. Hadoop, HBase, Spark, Kafka, Flink, Akka, Camel, Elastic et bien d'autres frameworks open-source ont été, chacun leur tour, passés au crible de nos tests construits autour de cas d'usage métiers.
@@ -42,47 +38,46 @@ Il est demandé aux personnes réalisant ce projet de se rapprocher des experts 
 A noter qu'un projet parallèle est en cours de réalisation au sein du Lab sur la gestion des workflows métiers des data pipeline.
 
 Les livrables attendus pour le projet:
-* une usine de dev "Big Data compliant" opérationnelle, documentée, administrable, fiable et facilement réutilisable (déployable dans un contexte client). L'usine doit donc pouvoir être reconstruite quasi-automatiquement "from scratch".
+* Une usine de dev "Big Data compliant" opérationnelle, documentée, administrable, fiable et facilement réutilisable (déployable dans un contexte client). L'usine doit donc pouvoir être reconstruite quasi-automatiquement "from scratch".
  * un socle de déploiement big data kubernetes/mesos disponible dans github et réutilisable (doc/code/scripts) sur des projets
-* une mise à jour du data pipeline de streaming-platform réarchitecturé en kappa dans github et opérationnel (build/déploiement/runnable) utilisant toujours Atom comme source de donnée. L'ensemble de la construction/architecture/démonstration doit être exhaustivement documenté afin d'assurer la continuité des travaux. (wiki). Le data pipeline doit être opérationnel ainsi que les use cases de test. Celui-ci doit garder ses caractéristiques de distributions des calculs, haute-performance et tolérant haut panne.
+* Une mise à jour du data pipeline de streaming-platform réarchitecturé en kappa dans github et opérationnel (build/déploiement/runnable) utilisant toujours Atom comme source de donnée. L'ensemble de la construction/architecture/démonstration doit être exhaustivement documenté afin d'assurer la continuité des travaux. (wiki). Le data pipeline doit être opérationnel ainsi que les use cases de test. Celui-ci doit garder ses caractéristiques de distributions des calculs, haute-performance et tolérant haut panne.
 Ce data pipeline doit utiliser le socle de déploiement sur kubernetes que ce soit en local (poste de développement) ou cluster de test (environnement multi-noeud).
- * une mise à jour des tutoriels hadoop-training sur github (code + tutoriel sur le wiki) avec les nouvelles technologies et architectures streaming (flink/streaming/kafka/elastic)
- * chaque phase du projet (itération) doivent être documenté (questions posées/décisions prises et leurs explications) afin de construire une base de connaissance commune
- * un rapport et une présentation finale est demandé (soutenance) expliquant la méthodologie mise en oeuvre pour les projets, les difficultés rencontrées, les solutions choisies, les points non encore résolus.
- * nous demandons un travail de data engineer Big Data "Full stack", ceci demande de la rigueur et de la méthodologie. Les choix d'architecture pris doivent être expliqués et justifiés accompagnés de document et de diagramme technique. 
+ * Une mise à jour des tutoriels hadoop-training sur github (code + tutoriel sur le wiki) avec les nouvelles technologies et architectures streaming (flink/streaming/kafka/elastic)
+ * Chaque phase du projet (itération) doivent être documenté (questions posées/décisions prises et leurs explications) afin de construire une base de connaissance commune
+ * Un rapport et une présentation finale est demandé (soutenance) expliquant la méthodologie mise en oeuvre pour les projets, les difficultés rencontrées, les solutions choisies, les points non encore résolus.
+ * Nous demandons un travail de data engineer Big Data "Full stack", ceci demande de la rigueur et de la méthodologie. Les choix d'architecture pris doivent être expliqués et justifiés accompagnés de document et de diagramme technique. 
 
 Le projet s'organisera de la façon suivante:
 * 1 mois - Montée en compétence sur les bons principes de développement (code quality, DevOps) 
---> phase d'incubation Finaxys Accademy
---> il est attendu à ce que le data engineer à la fin de cette phase, ai acquis les compétences d'agilité (notamment Scrum), une culture crafteuse, les bons principes de développement (clean code, TDD, refactoring, SOLID, YAGNI, DRY, KISS, etc..), CI/CD et DevOps
+  * --> phase d'incubation Finaxys Accademy
+  * --> il est attendu à ce que le data engineer à la fin de cette phase, ai acquis les compétences d'agilité (notamment Scrum), une culture crafteuse, les bons principes de développement (clean code, TDD, refactoring, SOLID, YAGNI, DRY, KISS, etc..), CI/CD et DevOps
 * 2-3 semaines de montée en compétence spécifique (1 mois maximum) avec des mises en pratique / compréhension des enjeux du projet / construction du plan de l'étude incluant:
- + montée en compétence sur l'architecture kappa
---> voir référence a lire (Kafka - Jay Kreps - Kafka, Martin Kleppmann - kappa, Tyler Akidau - Apache Beam, Stephan Ewen - Flink)
---> lire les REX de nos projets Big DAta (Flink, AMF, AWS, ...) + reprise du code et les executer
---> Voir les supports de formation Big Data de Finaxys (niveau débutant et avancée)
---> Livres obligatoires
- --  I <3 Log
- -- Making Sense of Stream Processing
---> Livre recommandé (must read in data engineer life)
+  * montée en compétence sur l'architecture kappa
+    * --> voir référence a lire (Kafka - Jay Kreps - Kafka, Martin Kleppmann - kappa, Tyler Akidau - Apache Beam, Stephan Ewen - Flink)
+    * --> lire les REX de nos projets Big DAta (Flink, AMF, AWS, ...) + reprise du code et les executer
+    * --> Voir les supports de formation Big Data de Finaxys (niveau débutant et avancée)
+    * --> Livres obligatoires
+      *  I <3 Log
+      * Making Sense of Stream Processing
+    * --> Livres recommandés (must read in data engineer life)
  -- HBase in Action
  -- Designing Data Intensive Applications
  -- High Performance Spark
  -- Hadoop Definitive Guilde
  -- Stream processing with apache Flink
-+ Montée en compétence/Autoformation sur les technologies Big Data: Zookeeper, Kafka, Akka, Flink, Elastic (serving layer), Kibana (dashboard) / Note : HBase/Spark/Apache Camel pourront être intégrés dans un 2nd temps selon l'avancée du projet.
---> possibilité de prendre en main certains composant via hadoop-tutoriel / streaming-platform
-+ Etude rapide des plateformes daPlatform et kafka Operator pour voir les possibilités d'intégration de ces outils à kubernetes
-+ Montée en compétence sur les technologies DevOps : kubernetes / DC-OS / Marathon
-+ Montée en compétence sur les technologies CI/CD si encore nécessaire (GitHub, Jenkins, Nexus, Maven, Ansible, HADeploy...)
-+ Montée en compétence sur le mode de fonctionnement d'Atom (simulateur de données financière)
-+ Montée en compétence et reprise des précédents projets de la communauté (Flink - Demo AMF - streaming platform - hadoop tutorial)
-+ Prise en main du minibig ou se fera le projet
-+ Echange régulierement avec les sachants de Finaxys (tribu big data/cdev) pour maitriser les outils, faire les bons choix et valider les hypothèses
-+ réflexion et constitution des traitements de données (transformation) à mettre en oeuvre et des rapports (dashboard) de visualisation (reprendre projets précédents) - reprendre projet précédent 
-+ bien penser la décomposition data pipeline / spécifique métier (voir ce qui a été fait à l'AMF + réflexion avec sachant Big Data)
+    * Montée en compétence/Autoformation sur les technologies Big Data: Zookeeper, Kafka, Akka, Flink, Elastic (serving layer), Kibana (dashboard) / Note : HBase/Spark/Apache Camel pourront être intégrés dans un 2nd temps selon l'avancée du projet.
+      * --> possibilité de prendre en main certains composant via hadoop-tutoriel / streaming-platform
+    *  Etude rapide des plateformes daPlatform et kafka Operator pour voir les possibilités d'intégration de ces outils à kubernetes
+    *  Montée en compétence sur les technologies DevOps : kubernetes / DC-OS / Marathon
+    *  Montée en compétence sur les technologies CI/CD si encore nécessaire (GitHub, Jenkins, Nexus, Maven, Ansible, HADeploy...)
+    *  Montée en compétence sur le mode de fonctionnement d'Atom (simulateur de données financière)
+    *  Montée en compétence et reprise des précédents projets de la communauté (Flink - Demo AMF - streaming platform - hadoop tutorial)
+    * Prise en main du minibig ou se fera le projet
+    * Echange régulierement avec les sachants de Finaxys (tribu big data/cdev) pour maitriser les outils, faire les bons choix et valider les hypothèses
+    * Réflexion et constitution des traitements de données (transformation) à mettre en oeuvre et des rapports (dashboard) de visualisation (reprendre projets précédents) - reprendre projet précédent 
+    * Bien penser la décomposition data pipeline / spécifique métier (voir ce qui a été fait à l'AMF + réflexion avec sachant Big Data)
 
 Une fois les outils et les enjeux compris et maîtrisé, un plan projet itératif sera proposé et validé par les responsables du projet (Pierre / Mehdi / Amjad). Les livrables intérmédiaires et finaux devront être clairement identifiés et justifiés.
-
 
 ### Sources:
 
