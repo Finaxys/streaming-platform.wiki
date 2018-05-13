@@ -88,13 +88,21 @@ https://github.com/Finaxys/streaming-platform/
 **Hadoop Tutorial**
 https://github.com/Finaxys/hadoop-tutorial/wiki
 
-**RoadMap**
-https://github.com/Finaxys/hadoop-tutorial/wiki/RoadMap
+**AMF ICY POC**
+https://github.com/Finaxys/amf-icy-poc
 
+**CACIB POC Big Data**
+https://github.com/Finaxys/Poc-Big-Data-CACIB
+
+**Hadoop Tutorial Big Data Roadmap**
+https://github.com/Finaxys/hadoop-tutorial/wiki/RoadMap
 
 ### Références:
 
-Kappa architecture / Fast Data
+**Flink Training**
+http://training.data-artisans.com
+
+**Kappa architecture / Fast Data**
 Questioning the Lambda Architecture (Jay Kreps – Confluent)
 https://www.oreilly.com/ideas/questioning-the-lambda-architecture
 The Log: What every software engineer should know about real-time data's unifying abstraction (Jay Kreps – Confluent)
@@ -115,18 +123,20 @@ http://nathanmarz.com/blog/how-to-beat-the-cap-theorem.html
 CAP Twelve Years Later: How the "Rules" Have Changed (Eric Brewer)
 https://www.infoq.com/articles/cap-twelve-years-later-how-the-rules-have-changed
 
-Streaming SQL & Table API
+**Streaming SQL & Table API**
 Streaming SQL Foundations: Why I ❤Streams+Tables
 https://www.infoq.com/presentations/beam-model-stream-table=theory
 
-Exactly Once / Event Sourcing
+**Exactly Once / Event Sourcing**
 An Overview of End-to-End Exactly-Once Processing in Apache Flink® (with Apache Kafka, too!)
 https://getpocket.com/a/read/2096799334
 Event sourcing using Kafka
 https://blog.softwaremill.com/event-sourcing-using-kafka-53dfd72ad45d
 
-Kubernetes & Big Data
+**Kubernetes & Big Data**
 Spark Streaming Checkpointing on Kubernetes
 https://banzaicloud.com/blog/spark-checkpointing/
 Introducing the Confluent Operator: Apache Kafka® on Kubernetes Made Simple
 https://www.confluent.io/blog/introducing-the-confluent-operator-apache-kafka-on-kubernetes/
+Youtube: Kafka in Containers in Docker in Kubernetes in The Cloud (Shopify) Kafka Summit 2018
+https://www.youtube.com/watch?v=l3UZZ8_KKLQ
