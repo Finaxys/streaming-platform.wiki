@@ -50,7 +50,7 @@ Ce data pipeline doit utiliser le socle de déploiement sur kubernetes que ce so
 Le projet s'organisera de la façon suivante:
 * 1 mois - Montée en compétence sur les bons principes de développement (code quality, DevOps) 
   * --> phase d'incubation Finaxys Accademy
-  * --> il est attendu à ce que le data engineer à la fin de cette phase, ai acquis les compétences d'agilité (notamment Scrum), une culture crafteuse, les bons principes de développement (clean code, TDD, refactoring, SOLID, YAGNI, DRY, KISS, etc..), CI/CD et DevOps
+  * --> il est attendu à ce que le data engineer à la fin de cette phase, aient acquis les compétences d'agilité (notamment Scrum), une culture crafteuse, les bons principes de développement (clean code, TDD, refactoring, SOLID, YAGNI, DRY, KISS, etc..), CI/CD et DevOps
 * 2-3 semaines de montée en compétence spécifique (1 mois maximum) avec des mises en pratique / compréhension des enjeux du projet / construction du plan de l'étude incluant:
   * montée en compétence sur l'architecture kappa
     * --> voir référence a lire (Kafka - Jay Kreps - Kafka, Martin Kleppmann - kappa, Tyler Akidau - Apache Beam, Stephan Ewen - Flink)
@@ -104,21 +104,29 @@ http://training.data-artisans.com
 **Kappa architecture / Fast Data**
 Questioning the Lambda Architecture (Jay Kreps – Confluent)
 https://www.oreilly.com/ideas/questioning-the-lambda-architecture
+
 The Log: What every software engineer should know about real-time data's unifying abstraction (Jay Kreps – Confluent)
 https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying
+
 The world beyond batch (Tyler Akidau - Google)
 https://www.oreilly.com/ideas/the-world-beyond-batch-streaming-101
 https://www.oreilly.com/ideas/the-world-beyond-batch-streaming-102
+
 Say Goodbye to Batch (Tyler Akidau - Google)
 https://docs.google.com/presentation/d/1zNVrvtLlT1UbnVrxiUNRuzn21vWnjB9svm9B8ge7nqc/present?slide=id.g298f7e182_10_0
+
 Batch is a special case of streaming (Kostas Tzoumas – dataArtisans)
 http://data-artisans.com/batch-is-a-special-case-of-streaming/
+
 “Turning the database inside out with Apache Samza” (Martin Kleppmann)
 https://www.youtube.com/watch?v=fU9hR3kiOK0
+
 You can’t sacrifice Partition Tolerance
 https://codahale.com/you-cant-sacrifice-partition-tolerance/
+
 How to beat the CAP Theorem (Nathan Marz)
 http://nathanmarz.com/blog/how-to-beat-the-cap-theorem.html
+
 CAP Twelve Years Later: How the "Rules" Have Changed (Eric Brewer)
 https://www.infoq.com/articles/cap-twelve-years-later-how-the-rules-have-changed
 
