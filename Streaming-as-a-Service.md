@@ -96,10 +96,24 @@ https://github.com/Finaxys/Poc-Big-Data-CACIB
 **Hadoop Tutorial Big Data Roadmap**
 https://github.com/Finaxys/hadoop-tutorial/wiki/RoadMap
 
+
+### Livres
+I <3 Logs
+https://drive.google.com/open?id=0B0rbIHmianecUXM5ZXRQeGE1Mm8
+
+Hbase in Action
+https://drive.google.com/open?id=0B_2ONt49EMdLWnIwUndUT3NzWjg
+
+Making Sense of Stream Processing
+https://drive.google.com/open?id=0B0rbIHmianecT0pSemhjZmxoN1k
+
 ### Références:
 
-**Flink Training**
+**Flink - dataArtisans Training**
 http://training.data-artisans.com
+
+**Confluent Training (slides)**
+https://drive.google.com/drive/folders/1ZW0zvmprau9h_gTflJ10MSDj6MCds2lA?usp=sharing
 
 **Kappa architecture / Fast Data**
 Questioning the Lambda Architecture (Jay Kreps – Confluent)
