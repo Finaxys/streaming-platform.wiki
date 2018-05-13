@@ -109,6 +109,9 @@ https://drive.google.com/open?id=0B_2ONt49EMdLWnIwUndUT3NzWjg
 Making Sense of Stream Processing
 https://drive.google.com/open?id=0B0rbIHmianecT0pSemhjZmxoN1k
 
+Designing Data Intensive Application
+https://drive.google.com/open?id=0B0rbIHmianecX192anpycWdFaFE
+
 ### Références:
 
 **Flink - dataArtisans Training**
