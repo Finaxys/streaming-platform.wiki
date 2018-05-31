@@ -9,6 +9,7 @@
 * [[ElasticSearch-Installation]]
 * [[Logstash-Installation]]
 * [[Kibana-Installation]]
+* [[Jenkins-Installation]]
 
 
 
