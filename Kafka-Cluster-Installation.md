@@ -18,12 +18,12 @@
 <a name="download-kafka"></a>
 ## Download kafka
     cd /root/kafka
-    wget http://apache.crihan.fr/dist/kafka/0.8.2.2/kafka_2.10-0.8.2.2.tgz
+    wget http://mirror.ibcp.fr/pub/apache/kafka/1.1.0/kafka_2.11-1.1.0.tgz
 
 <a name="extract-it"></a>
 ## Extract it
-    tar -xvf kafka_2.10-0.8.2.2.tgz
-    cd kafka_2.10-0.8.2.2
+    tar -xvf kafka_2.11-1.1.0.tgz
+    cd kafka_2.11-1.1.0
 
 <a name="edit-server-configuration"></a>
 ## Edit server configuration 
