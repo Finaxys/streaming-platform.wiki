@@ -1,17 +1,21 @@
 # Create a Virtual Private Network with Amazon Web Service
 
 <!-- MarkdownTOC -->
-- [Access to the VPC page](#access-to-VPC-page)
+- [Access to the VPC page](#access-to-vpc-page)
 - [Create a VPC](#create-vpc)
 - [Create a public subnet](#create-public-subnet)
 - [Create a private subnet](#create-private-subnet)
 - [Create an Internet Gateway](#create-internet-gateway)
-- [Attach to the VPC](#attach-to-vpc)
+- [Attach the Internet Gateway to the VPC](#attach-to-vpc)
 - [Create a private Route Table](#create-private-route-table)
 - [Create a public Route Table](#create-public-route-table)
+- [Configure the Route Tables (private & public)](#configure-route-tables)
+- [Auto assign IP settings](#auto-assign-ip-settings)
+- [Use the VPC](#use-vpc)
 
 <!-- /MarkdownTOC -->
 
+<a name="access-to-vpc-page"></a>
 ## Access to the VPC page
     Create your AWS account
     Go to : [https://us-east-2.console.aws.amazon.com](https://us-east-2.console.aws.amazon.com)
@@ -21,7 +25,7 @@
 ## Create a VPC
     In the Resources, select "VPC"
     Click on "Create VPC"
-    Name Tag : dcos-master-vpc
+    Name Tag : dcos-vpc
     IPv4 CIDR block : 10.0.0.0/16
     IPV6 CIDR block : No IPv6 CIDR Block
     Tenancy : Default
@@ -32,7 +36,7 @@
     In the left side menu, select "Subnets"
     Click on "Create Subnet"
     Name tag : public-subnet
-    VPC : Select dcos-master-vpc
+    VPC : Select dcos-vpc
     Availability Zone : Arbitrarily, we choose "us-east-1a"
     IPv4 CIDR block : 10.0.1.0/24
     Click on "Yes, Create"
@@ -42,7 +46,7 @@
     In the left side menu, select "Subnets"
     Click on "Create Subnet"
     Name tag : private-subnet
-    VPC : Select dcos-master-vpc
+    VPC : Select dcos-vpc
     Availability Zone : Arbitrarily, we choose "us-east-1b"
     IPv4 CIDR block : 10.0.2.0/24
     Click on "Yes, Create"
@@ -51,28 +55,100 @@
 ## Create an Internet Gateway
     In the left side menu, select "Internet Gateway"
     Click on "Create Internet Gateway"
-    Name tag: dcos-master-igw
+    Name tag: dcos-igw
     Click on "Yes, Create"
 
 <a name="attach-to-vpc"></a>
-## Attach the Internet Gateway to VPC
-    In the Internet Gateways page, select dcos-master-igw
+## Attach the Internet Gateway to the VPC
+    In the Internet Gateways page, select dcos-igw
     Click on "Yes, Attach"
 
 <a name="create-public-route-table"></a>
 ## Create a public route table
     In the Route Tables page,
     Click on "Create Route Table"
-    Name tag : dcos-master-public-rt
-    VPC : dcos-master-vpc
+    Name tag : dcos-public-rt
+    VPC : dcos-vpc
     Click on "Yes, Create"
 
 <a name="create-private-route-table"></a>
 ## Create a private route table
     In the Route Tables page,
     Click on "Create Route Table"
-    Name tag : dcos-master-private-rt
-    VPC : dcos-master-vpc
+    Name tag : dcos-private-rt
+    VPC : dcos-vpc
     Click on "Yes, Create"
 
-    
+<a name="configure-route-tables"></a>
+## Configure the route tables
+    In the Route Tables page,
+    Select dcos-vpc
+
+    * In the "Routes" tab of it, click on "Edit"
+      Click on "Add another route"
+      Destination : 0.0.0.0/0, to reach any IP address
+      Target : Select the target
+      Click on "Save"
+
+      In the "Subnet Associations" tab,
+      Click on "Edit"
+      Select the public-subnet
+      Click on "Save"
+
+    * For the private subnet, we don't need to attach any route table.
+      In the "Subnet Associations" tab,
+      Select the private-subnet
+      Click on "Save"
+
+<a name="auto-assign-ip-settings"></a>
+## Auto assign IP settings
+    In the Subnets page,
+    Select the public-subnet,
+    Click on "Modify auto-assign IP settings"
+    Check "Enable auto-assign public IPv4 address"
+    Click on "Save" and then, "Close".
+
+
+<a name="use-vpc"></a>
+## Use the VPC
+   In Instances page,
+   Click on "Running Instances"
+   Click on "Launch Instance"
+
+   1. Choose an Amazon Machine Image (AMI)
+      Select Red Hat Enterprise Linux (that is compatible with our system, CentOS 7)
+   2. Choose an Instance Type
+      Select t2.large to fit with Kubernetes requirements.
+      Click on "Next: Configure Instance Details"
+   3. Configure Instance Details
+      Number of instances : 5  (1 Server, 1 Master, 3 Agents)
+      Network : Select dcos-vpc
+      Subnet : Select public-subnet
+      Click "Next: Add Storage"
+   4. Add Storage
+      Click "Next: Add Tags"
+      Key : Name
+      Value : dcos
+   5. Add Tags
+      Click "Next: Configure Security Group"
+   6. Configure Security Group
+      Assign a security group : Check "Create a **new** security group"
+      Add the following config : 
+          - Type : HTTP
+          - Protocol : TCP
+          - Port Range : 80
+          - Source : Custom -> 0.0.0.0/0, ::/0
+      Click on "Review and Launch"
+   7. Review Instance Launch
+      Click on "Launch"
+      Select "Create a new key pair"
+      Name : dcos-cloud
+      Click on "Download Key Pair"
+      Click on "Launch Instances"
+
+   After "Your instances are now launching" message, go to the bottom and click "View Instances".
+   You can refresh the content with the top right icon.
+
+Congratulation, you have now your 5 instances launching on the VPC ! 
+
+        
