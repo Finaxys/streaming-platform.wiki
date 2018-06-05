@@ -115,23 +115,23 @@
    Click on "Running Instances"
    Click on "Launch Instance"
 
-   1. Choose an Amazon Machine Image (AMI)
+   ### 1. Choose an Amazon Machine Image (AMI)
       Select Red Hat Enterprise Linux (that is compatible with our system, CentOS 7)
-   2. Choose an Instance Type
+   ### 2. Choose an Instance Type
       Select t2.large to fit with Kubernetes requirements.
       Click on "Next: Configure Instance Details"
-   3. Configure Instance Details
+   ### 3. Configure Instance Details
       Number of instances : 5  (1 Server, 1 Master, 3 Agents)
       Network : Select dcos-vpc
       Subnet : Select public-subnet
       Click "Next: Add Storage"
-   4. Add Storage
+   ### 4. Add Storage
       Click "Next: Add Tags"
       Key : Name
       Value : dcos
-   5. Add Tags
+   ### 5. Add Tags
       Click "Next: Configure Security Group"
-   6. Configure Security Group
+   ### 6. Configure Security Group
       Assign a security group : Check "Create a **new** security group"
       Add the following config : 
           - Type : HTTP
@@ -139,7 +139,7 @@
           - Port Range : 80
           - Source : Custom -> 0.0.0.0/0, ::/0
       Click on "Review and Launch"
-   7. Review Instance Launch
+   ### 7. Review Instance Launch
       Click on "Launch"
       Select "Create a new key pair"
       Name : dcos-cloud
@@ -147,6 +147,7 @@
       Click on "Launch Instances"
 
    After "Your instances are now launching" message, go to the bottom and click "View Instances".
+   
    You can refresh the content with the top right icon.
 
 Congratulation, you have now your 5 instances launching on the VPC ! 
