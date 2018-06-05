@@ -80,8 +80,8 @@ Click on "New item"
          - Check "Lightweight checkout"
 
 ### Add the webhook url
-    You have to add the webhook url into the project's Github repository in order to get the **Auto trigger** mechanism   to work : 
-    Settings -> Webhooks -> Service -> Add Webhook -> Fill the payload URL with your Jenkins webhook
-    Check "Just the push event" 
+    - You have to add the webhook url into the project's Github repository in order to get the **Auto trigger** mechanism   to work : 
+      Settings -> Webhooks -> Service -> Add Webhook -> Fill the payload URL with your Jenkins webhook
+    - Check "Just the push event" 
 
 
