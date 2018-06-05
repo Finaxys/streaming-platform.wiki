@@ -109,7 +109,6 @@
     Check "Enable auto-assign public IPv4 address"
     Click on "Save" and then, "Close".
 
-
 <a name="use-vpc"></a>
 ## Use the VPC
    In Instances page,
@@ -148,6 +147,7 @@
       Click on "Launch Instances"
       After "Your instances are now launching" message, go to the bottom and click "View Instances".
 
+<a name="check-out-created-instances"></a>
 ## Check out the created instances
    You can click on the top right refresh icon to refresh the content.
 
