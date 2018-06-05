@@ -12,6 +12,7 @@
 - [Configure the Route Tables (private & public)](#configure-route-tables)
 - [Auto assign IP settings](#auto-assign-ip-settings)
 - [Use the VPC](#use-vpc)
+- [Check out the created instances](#check-out-created-instances)
 
 <!-- /MarkdownTOC -->
 
@@ -145,10 +146,10 @@
       Name : dcos-cloud
       Click on "Download Key Pair"
       Click on "Launch Instances"
+      After "Your instances are now launching" message, go to the bottom and click "View Instances".
 
-   After "Your instances are now launching" message, go to the bottom and click "View Instances".
-   
-   You can refresh the content with the top right icon.
+## Check out the created instances
+   You can click on the top right refresh icon to refresh the content.
 
 Congratulation, you have now your 5 instances launching on the VPC ! 
 
