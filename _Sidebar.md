@@ -26,3 +26,6 @@
 ## AWS Compatibility
 * [[Amazon EMR Stack Versions]]
 * [[Create a VPC in AWS]]
+
+## CI/CD
+* [[Create a Jenkins pipeline]]
