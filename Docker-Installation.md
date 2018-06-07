@@ -24,8 +24,8 @@ To check it has been installed, run `sudo docker ps`.
 <a name="install-docker-compose"></a>
 ## Install docker-compose
 This is a command that will make the orchestration of the different containers.<br/>
-To install docker-compose, check out the [official Compose documentation](https://docs.docker.com/compose/install/).<br/>
-To check it has been installed, run `docker-compose`.
+To install docker-compose, check out the [official Compose documentation](https://docs.docker.com/compose/install/) .<br/>
+To check it has been installed, run `docker-compose` .
    
 
    
