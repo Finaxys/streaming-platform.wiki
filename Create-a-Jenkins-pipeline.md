@@ -1,7 +1,5 @@
 Note : If you want to see how to install Jenkins, check out the doc : [Jenkins installation](https://github.com/Finaxys/streaming-platform/wiki/Jenkins-Installation)
 
-# Create a Jenkins pipeline
-
 <!-- MarkdownTOC -->
 
 - [Configuration on the Jenkins Web Interface](#configuration-jenkins)
