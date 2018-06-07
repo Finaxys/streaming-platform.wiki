@@ -81,18 +81,18 @@ Replace the data between <> with your own data.<br /> Moreover, `<your-project.j
 
 This will output FinanceFlinkProject-0.1.jar
 
+### Build and run the containers
+    cd streaming-platform 
+    sudo docker-compose build --> Build docker-compose.yml
+    sudo docker-compose up --> Run the 3 containers (Kafka, Zookeeper and Flink)
+
 ### Get Kafka's container id
     sudo docker ps
 
 ### Get the IP Adress of Kafka's container :  
-    sudo docker inspect <kafka_container_id> | grep "IPAddress
+    sudo docker inspect <kafka_container_id> | grep "IPAddress"
 
 ### Add Kafka's container IP address to the /etc/hosts file like this : 
     172.20.0.3      kafka
-
-### Finally, build and run the containers
-    cd streaming-platform 
-    sudo docker-compose build --> Build docker-compose.yml
-    sudo docker-compose up --> Run the 3 containers (Kafka, Zookeeper and Flink)
 
 
