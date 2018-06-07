@@ -35,13 +35,13 @@ Quite simply, volumes are directories (or files) that are outside of the default
 Requirement : <br/>
 Make sure you have Docker and docker-compose installed. If not, you can follow the [Docker Install documentation](https://github.com/Finaxys/streaming-platform/wiki/Docker-Installation).
 
-In stream-layer2, create a file named `Dockerfile`
+In your project, create a file named `Dockerfile`
 
     # Download the image of Maven from DockerHub
     FROM maven:3.5.2-jdk-8
     # Create a volume
-    VOLUME /home/finaxys/StreamingAsAService/streaming-platform/stream-layer2
-    VOLUME /home/finaxys/.m2
+    VOLUME <path_to_your_project>
+    VOLUME <path_to_your_home_directory/>.m2
     RUN mkdir /docker/proj /docker/flink -p
     RUN cd /docker/flink && wget https://archive.apache.org/dist/flink/flink-1.4.2/flink-1.4.2-bin-scala_2.11.tgz
     COPY pom.xml /docker/proj/pom.xml
@@ -76,7 +76,7 @@ In the root path of streaming-platform, create a file named `docker-compose.yml`
           hostname: zookeeper
 
         flink:
-          build: <./your-project-directory>
+          build: <./path_to_your_project_directory>
           volumes:
             - /opt/volumes/m2/:/usr/share/maven/ref/repository
             - /opt/volumes/m2r/:/root/.m2
