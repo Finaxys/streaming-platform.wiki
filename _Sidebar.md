@@ -2,7 +2,7 @@
 
 ## Platform v2
 * [[Streaming-as-a-Service]]
-* [[Streaming-platform Datapipeline]]
+* [[Platform v2 Datapipeline]]
 
 ## Install Instructions
 * [[Kafka-Cluster-Installation]]
