@@ -1,0 +1,83 @@
+<!-- MarkdownTOC -->
+- [Docker architecture](#docker-architecture)
+- [Glossary](#glossary)
+- [Create a docker container](#create-docker-container)
+
+<!-- /MarkdownTOC -->
+
+After you've installed Docker, you can run 3 containers: Zookeeper container, Kafka container and Flink Container.
+
+<a name="docker-architecture"></a>
+## Docker architecture
+![docker-architecture](https://github.com/Finaxys/streaming-platform/blob/master/images/docker-architecture.png)
+
+<a name="glossary"></a>
+## Glossary
+### Volume
+In order to be able to save (persist) data and also to share data between containers, Docker came up with the concept of volumes.<br/>
+Quite simply, volumes are directories (or files) that are outside of the default Union File System and exist as normal directories and files on the host filesystem.
+
+<a name="create-docker-container"></a>
+## Create a docker container
+In stream-layer2, create a file named `DockerFile`
+
+    FROM maven:3.5.2-jdk-8 # Download the image of Maven from DockerHub
+    VOLUME /home/finaxys/StreamingAsAService/streaming-platform/stream-layer2 # Create a volume
+    VOLUME /home/finaxys/.m2
+    RUN mkdir /docker/proj /docker/flink -p
+    RUN cd /docker/flink && wget https://archive.apache.org/dist/flink/flink-1.4.2/flink-1.4.2-bin-scala_2.11.tgz
+    COPY pom.xml /docker/proj/pom.xml
+    COPY src /docker/proj/src
+    EXPOSE 8081 ### Open Flink container's port 8081
+    RUN cd /docker/proj && mvn clean && mvn package # Build
+    RUN cd /docker/flink && tar -xf flink-1.4.2-bin-scala_2.11.tgz # Unzip
+
+
+In the root path of streaming-platform, create a file named "docker-compose.yml". Add the following code :                                                                                                                                                                      
+                                                                                                                                                                                                                                                                                                                                                               
+    version: '2'
+    services:
+        kafka:
+          image: "wurstmeister/kafka"
+          ports:
+            - "9092:9092"
+          hostname: kafka
+          links:
+            - zookeeper
+          environment:
+            - KAFKA_ADVERTISED_HOST_NAME=kafka
+            - KAFKA_ZOOKEEPER_CONNECT=zookeeper:2181
+            - KAFKA_ADVERTISED_PORT=9092
+
+        zookeeper:
+          image: wurstmeister/zookeeper
+          ports:
+            - "2181:2181"
+          hostname: zookeeper
+
+        flink:
+          build: <./your-project-directory>
+          volumes:
+            - /opt/volumes/m2/:/usr/share/maven/ref/repository
+            - /opt/volumes/m2r/:/root/.m2
+          links:
+            - kafka
+          ports:
+            - "8081:8081"
+          command: /bin/bash -c "cd /docker/flink/flink-1.4.2 && ./bin/start-local.sh && ./bin/flink run /docker/proj/target/<your-project.jar>"
+
+### Get Kafka's container id
+    sudo docker ps
+
+### Get the IP Adress of Kafka's container :  
+    sudo docker inspect <kafka_container_id> | grep "IPAddress
+
+### Add Kafka's container IP address to the /etc/hosts file like this : 
+    172.20.0.3      kafka
+
+### Finally, build and run the containers
+    cd streaming-platform 
+    sudo docker-compose build --> Build docker-compose.yml
+    sudo docker-compose up --> Run the 3 containers (Kafka, Zookeeper and Flink)
+
+
