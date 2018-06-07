@@ -95,4 +95,7 @@ This will output FinanceFlinkProject-0.1.jar
 ### Add Kafka's container IP address to the /etc/hosts file like this : 
     172.20.0.3      kafka
 
+### Modify in your project the broker list to < IPAddress >:9092.
+Example :
 
+    bootstrap.kafka.servers=172.18.0.3:9092
