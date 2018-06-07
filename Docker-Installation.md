@@ -19,6 +19,11 @@
 ## Install Docker
 Docker provides an installation for the following distributions : CentOS (what platform v2 uses), Debian, Fedora, Ubuntu.<br/>
 To install Docker, you can check out the [official documentaion](https://docs.docker.com/install).
+
+<a name="install-docker-compose"></a>
+## Install docker-compose
+This is a command that will make the orchestration of the different containers.<br/>
+To install docker-compose, check out the [official Compose documentation](https://docs.docker.com/compose/install/).
    
 
    
