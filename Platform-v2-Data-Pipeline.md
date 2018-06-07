@@ -13,8 +13,8 @@ Streaming-platform is a project that takes a large volume of data from ATOM, and
 <a name="environment-installation"></a>
 ## Environment installation
 To run the environment, there are some prerequisites : 
- - [Install Flink] (https://ci.apache.org/projects/flink/flink-docs-release-1.5/quickstart/setup_quickstart.html)
- - [Install Kafka] (https://github.com/Finaxys/streaming-platform/wiki/Kafka-Cluster-Installation)
+ - [Install Flink](https://ci.apache.org/projects/flink/flink-docs-release-1.5/quickstart/setup_quickstart.html)
+ - [Install Kafka](https://github.com/Finaxys/streaming-platform/wiki/Kafka-Cluster-Installation)
 
 <a name="what-is-a-data-pipeline"></a>
 ## Data pipeline
