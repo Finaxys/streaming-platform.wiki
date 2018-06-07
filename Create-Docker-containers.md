@@ -9,7 +9,10 @@ After you've installed Docker, you can run 3 containers: Zookeeper container, Ka
 
 <a name="docker-architecture"></a>
 ## Docker architecture
+
 ![docker-architecture](https://github.com/Finaxys/streaming-platform/blob/master/images/docker-architecture.png)
+
+
 
 <a name="glossary"></a>
 ## Glossary
@@ -34,7 +37,8 @@ In stream-layer2, create a file named `Dockerfile`
     RUN cd /docker/flink && wget https://archive.apache.org/dist/flink/flink-1.4.2/flink-1.4.2-bin-scala_2.11.tgz
     COPY pom.xml /docker/proj/pom.xml
     COPY src /docker/proj/src
-    EXPOSE 8081 ### Open Flink container's port 8081
+    # Open Flink container's port 8081
+    EXPOSE 8081
     # Build
     RUN cd /docker/proj && mvn clean && mvn package
     # Unzip
