@@ -3,6 +3,7 @@
 - [What is Docker ?](#what-is-docker)
 - [Why Docker instead of Virtual Machines ?](#docker-vs-virtual-machines)
 - [Install Docker](#install-docker)
+- [Install docker-compose](#install-docker-compose)
 
 <!-- /MarkdownTOC -->
 
