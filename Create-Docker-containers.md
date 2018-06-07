@@ -1,7 +1,7 @@
 <!-- MarkdownTOC -->
 - [Docker architecture](#docker-architecture)
 - [Glossary](#glossary)
-- [Create a docker container](#create-docker-container)
+- [Create docker containers](#create-docker-containers)
 
 <!-- /MarkdownTOC -->
 
@@ -21,7 +21,7 @@ In order to be able to save (persist) data and also to share data between contai
 Quite simply, volumes are directories (or files) that are outside of the default Union File System and exist as normal directories and files on the host filesystem.
 
 <a name="create-docker-container"></a>
-## Create a docker container
+## Create docker containers
 
 Requirement : <br/>
 Make sure you have Docker and docker-compose installed. If not, you can follow the [Docker Install documentation](https://github.com/Finaxys/streaming-platform/wiki/Docker-Installation).
