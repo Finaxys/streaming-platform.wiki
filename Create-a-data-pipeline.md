@@ -1,12 +1,15 @@
 Streaming-platform is a project that takes a large volume of data from ATOM, and then uses Kafka and Flink to process this data in real time. 
 
 <!-- MarkdownTOC -->
-- [What is a data pipeline ?](#what-is-a-data-pipeline)
+- [Data pipeline](#what-is-a-data-pipeline)
+- [Data source](#what-is-a-data-source)
+- [Kafka](#what-is-kafka)
+- [Flink](#what-is-flink)
 
 <!-- /MarkdownTOC -->
 
 <a name="what-is-a-data-pipeline"></a>
-## What is a data pipeline ?
+## Data pipeline
 It is a data processing engine that runs inside your applications, APIs and jobs, to filter, transform and migrate data.<br/>
 It refers to any set of processing elements that move data from one system to another, possibly transforming the data along the way.
 
@@ -14,6 +17,7 @@ Below, you can see an example of data pipeline :
 
 ![data-pipeline](https://github.com/Finaxys/streaming-platform/blob/master/images/data-pipeline.png)
 
+<a name="what-is-a-data-source"></a>
 ### Data source
 It is the location where the data that is being used come from (ATOM, Twitter, IoT...).
 
@@ -32,17 +36,19 @@ ATOM generates these kind of data :
 
 For more information, click [here](https://github.com/Finaxys/streaming-platform/wiki/ATOM-Simulation-Anatomy).
 
-### What is Kafka ?
+<a name="what-is-kafka"></a>
+## Kafka
 [Apache Kafka](https://kafka.apache.org/) is a distributed messaging queue providing real-times analytics. It is a **fast**, **scalable**, **durable**, and **fault-tolerant**, **publish-subscribe message** system. You can take a look at the official [Quickstart documentation](https://kafka.apache.org/quickstart).<br/>
 In this streaming-platform project, we use Kafka to collect data from the data source in real time.
-   
-### What is Flink ?
+
+<a name="what-is-flink"></a>
+## Flink
 Apache Flink is an open-source stream processing framework for distributed, high-performing, always available, and accurate data streaming applications.
 
 
 In our case, we both extract data from Kafka topic and then we analyze and transform it in real time with in order to obtain relevant analyzes in real time on a large amount of data. Below, is a description of our usage of Flink :
 
-#### src/main/java/com.finaxys/flink
+### src/main/java/com.finaxys/flink
 * **AgentConsumer** collects data from "TopicSAAS" topic using `AgentSchema`.<br/>
    AgentSchema allows to serialize and deserialize data.<br/>
    Then it aggregates the sum of the value of the attribute `Cash` grouped by `Agent` in real time, using Table API & SQL.<br/>
