@@ -20,24 +20,27 @@ Quite simply, volumes are directories (or files) that are outside of the default
 <a name="create-docker-container"></a>
 ## Create a docker container
 
-Requirement : Make sure you have Docker and docker-compose installed. If not, you can follow the [Docker Install documentation](https://github.com/Finaxys/streaming-platform/wiki/Docker-Installation).
+Requirement : <br/>
+Make sure you have Docker and docker-compose installed. If not, you can follow the [Docker Install documentation](https://github.com/Finaxys/streaming-platform/wiki/Docker-Installation).
 
+In stream-layer2, create a file named `Dockerfile`
 
-In stream-layer2, create a file named `DockerFile`
-
-    FROM maven:3.5.2-jdk-8 # Download the image of Maven from DockerHub
-    VOLUME /home/finaxys/StreamingAsAService/streaming-platform/stream-layer2 # Create a volume
+    # Download the image of Maven from DockerHub
+    FROM maven:3.5.2-jdk-8
+    # Create a volume
+    VOLUME /home/finaxys/StreamingAsAService/streaming-platform/stream-layer2
     VOLUME /home/finaxys/.m2
     RUN mkdir /docker/proj /docker/flink -p
     RUN cd /docker/flink && wget https://archive.apache.org/dist/flink/flink-1.4.2/flink-1.4.2-bin-scala_2.11.tgz
     COPY pom.xml /docker/proj/pom.xml
     COPY src /docker/proj/src
     EXPOSE 8081 ### Open Flink container's port 8081
-    RUN cd /docker/proj && mvn clean && mvn package # Build
-    RUN cd /docker/flink && tar -xf flink-1.4.2-bin-scala_2.11.tgz # Unzip
+    # Build
+    RUN cd /docker/proj && mvn clean && mvn package
+    # Unzip
+    RUN cd /docker/flink && tar -xf flink-1.4.2-bin-scala_2.11.tgz
 
-
-In the root path of streaming-platform, create a file named "docker-compose.yml". Add the following code :                                                                                                                                                                      
+In the root path of streaming-platform, create a file named `docker-compose.yml`. Add the following code :                                                                                                                                                                      
                                                                                                                                                                                                                                                                                                                                                                
     version: '2'
     services:
@@ -69,6 +72,14 @@ In the root path of streaming-platform, create a file named "docker-compose.yml"
           ports:
             - "8081:8081"
           command: /bin/bash -c "cd /docker/flink/flink-1.4.2 && ./bin/start-local.sh && ./bin/flink run /docker/proj/target/<your-project.jar>"
+
+Replace the data between <> with your own data.<br /> Moreover, `<your-project.jar>` can be found by looking at your project `pom.xml`.
+
+    <artifactId>FinanceFlinkProject</artifactId>
+    <version>0.1</version>
+    <packaging>jar</packaging>
+
+This will output FinanceFlinkProject-0.1.jar
 
 ### Get Kafka's container id
     sudo docker ps
