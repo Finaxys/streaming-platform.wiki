@@ -1,12 +1,20 @@
 Streaming-platform is a project that takes a large volume of data from ATOM, and then uses Kafka and Flink to process this data in real time. 
 
 <!-- MarkdownTOC -->
+- [Environment installation](#environment-installation)
 - [Data pipeline](#what-is-a-data-pipeline)
 - [Data source](#what-is-a-data-source)
 - [Kafka](#what-is-kafka)
 - [Flink](#what-is-flink)
 
 <!-- /MarkdownTOC -->
+
+
+<a name="environment-installation"></a>
+## Environment installation
+To run the environment, there are some prerequisites : 
+ - Install Flink
+ - [Install Kafka](https://github.com/Finaxys/streaming-platform/wiki/Kafka-Cluster-Installation)
 
 <a name="what-is-a-data-pipeline"></a>
 ## Data pipeline
@@ -49,11 +57,11 @@ Apache Flink is an open-source stream processing framework for **distributed**, 
 In our case, we both extract data from Kafka topic and then we analyze and transform it in real time with in order to obtain relevant analyzes in real time on a large amount of data. Below, is a description of our usage of Flink :
 
 #### ./src/main/java/com.finaxys/flink
-* **AgentConsumer** collects data from "TopicSAAS" topic using `AgentSchema`.<br/>
+* **AgentConsumer** collects data from `TopicSAAS` topic using `AgentSchema`.<br/>
    AgentSchema allows to serialize and deserialize data.<br/>
    Then it aggregates the sum of the value of the attribute `Cash` grouped by `Agent` in real time, using Table API & SQL.<br/>
    Finally, it reinjects the result `(Agent;Sum_of_cash)` in another Kafka topic named `ResultCashByAgents`.
 
-* **PriceConsumer** collects data from "TopicSAAS" topic using `CashByAgentSchema` for serialization/deserialization.<br/>
+* **PriceConsumer** collects data from `TopicSAAS` topic using `CashByAgentSchema` for serialization/deserialization.<br/>
   Then it keeps the minimum of `bestAskPrice` (best current buy price) and the `bestBidPrice` (best current sell price) grouped by `obName` (the price name).<br/>
   Finally, it reinjects the result `(Price;bestAskPrice;bestBidPrice)` in another Kafka topic named `ResultMinMaxPrice`.
