@@ -20,7 +20,7 @@ Quite simply, volumes are directories (or files) that are outside of the default
 <a name="create-docker-container"></a>
 ## Create a docker container
 
-Requirement : Make sure you have Docker installed. If not, you can follow the [Docker Install documentation](https://github.com/Finaxys/streaming-platform/wiki/Docker-Installation).
+Requirement : Make sure you have Docker and docker-compose installed. If not, you can follow the [Docker Install documentation](https://github.com/Finaxys/streaming-platform/wiki/Docker-Installation).
 
 
 In stream-layer2, create a file named `DockerFile`
