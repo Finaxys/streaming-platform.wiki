@@ -43,12 +43,12 @@ In this streaming-platform project, we use Kafka to collect data from the data s
 
 <a name="what-is-flink"></a>
 ## Flink
-Apache Flink is an open-source stream processing framework for distributed, high-performing, always available, and accurate data streaming applications.
+Apache Flink is an open-source stream processing framework for **distributed**, **high-performing**, **always available**, and **accurate data streaming** applications.
 
 
 In our case, we both extract data from Kafka topic and then we analyze and transform it in real time with in order to obtain relevant analyzes in real time on a large amount of data. Below, is a description of our usage of Flink :
 
-### src/main/java/com.finaxys/flink
+#### ./src/main/java/com.finaxys/flink
 * **AgentConsumer** collects data from "TopicSAAS" topic using `AgentSchema`.<br/>
    AgentSchema allows to serialize and deserialize data.<br/>
    Then it aggregates the sum of the value of the attribute `Cash` grouped by `Agent` in real time, using Table API & SQL.<br/>
