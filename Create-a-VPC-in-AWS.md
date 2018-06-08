@@ -173,6 +173,13 @@ Check out the schema describing the streaming-platform v2 VPC architecture below
       Click on "Download Key Pair"
       Click on "Launch Instances"
       After "Your instances are now launching" message, go to the bottom and click "View Instances".
+   
+   ### Connect to each of your machines and set the same clock : 
+      sudo yum install ntpd
+      systemctl start ntpd
+
+   ### Disable the firewall on each machine : 
+      systemctl disable firewalld # or "service firewalld stop"
 
 <a name="check-out-created-instances"></a>
 ## Check out the created instances
