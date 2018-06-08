@@ -1,6 +1,6 @@
 <!-- /MarkdownTOC -->
 - [Requirements](#requirements)
-- [Run Mesosphere](#run-mesosphere)
+- [Run Mesosphere on the cluster](#run-mesosphere)
 <!-- /MarkdownTOC -->
 
 <a name="requirements"></a>
@@ -8,7 +8,7 @@
 * Check out our documentation about [Mesosphere 1.10](https://github.com/Finaxys/streaming-platform/wiki/Mesosphere-DCOS-Installation) to install it.
 
 <a name="run-mesosphere"></a>
-## Run Mesosphere
+## Run Mesosphere on the cluster
 After you've installed Mesosphere, run the GUI and open the appropriate URL with your favorite browser. You should see a window allowing you to configure the _Deployment Settings_ and _DC/OS Environment Settings_. Let's see now how to configure them.
 
 ### Deployment Settings
@@ -48,4 +48,4 @@ If you want to deploy using [Amazon VPC](https://github.com/Finaxys/streaming-pl
 #### Submit
     Click on "Run Pre Flight" button. This last step may take some time.
 
-Congratulation, Mesosphere is now available on the cloud.
+Congratulation, Mesosphere is now available on the cluster !
