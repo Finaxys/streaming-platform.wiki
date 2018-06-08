@@ -48,7 +48,7 @@ After you've installed Mesosphere, run the GUI and open the appropriate URL with
 
 ### DC/OS Environment Settings
 #### Update the DNS Server
-    8.8.8.8,8.8.4.4
+    8.8.8.8,8.8.4.4 # Google's DNS
 
 #### IP Detect Script
 If you want to deploy using [Amazon VPC](https://github.com/Finaxys/streaming-platform/wiki/Create-a-VPC-in-AWS) : <br/>
