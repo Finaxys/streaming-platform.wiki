@@ -33,4 +33,4 @@
 ## CI/CD
 * [[Create a Jenkins pipeline]]
 * [[Create Docker containers]]
-* [[Deploy with Mesophere]]
+* [[Deploy with Mesosphere]]
