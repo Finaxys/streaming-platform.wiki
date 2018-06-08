@@ -23,4 +23,4 @@ Click here to [install Mesosphere DC/OS v1.10](https://docs.mesosphere.com/1.10/
 
 <a name="what-next"></a>
 ## Where to go next
-Check out how to [run Mesosphere in your cluster](https://github.com/Finaxys/streaming-platform/wiki/Deploy-with-Mesosphere).
+Check out how to [run Mesosphere on the cluster](https://github.com/Finaxys/streaming-platform/wiki/Run-Mesosphere-on-the-cluster).
