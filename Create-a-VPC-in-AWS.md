@@ -166,14 +166,6 @@ Check out the schema describing the streaming-platform v2 VPC architecture below
           - Port Range : 80
           - Source : Custom -> 0.0.0.0/0, ::/0
       Click on "Review and Launch"
-   ### 7. Review Instance Launch
-      Click on "Launch"
-      Select "Create a new key pair"
-      Name : dcos-cloud
-      Click on "Download Key Pair"
-      Click on "Launch Instances"
-      After "Your instances are now launching" message, go to the bottom and click "View Instances".
-   
    ### Connect to each of your machines and set the same clock : 
       sudo yum install ntpd
       systemctl start ntpd
@@ -181,6 +173,13 @@ Check out the schema describing the streaming-platform v2 VPC architecture below
    ### Disable the firewall on each machine : 
       systemctl disable firewalld # or "service firewalld stop"
 
+   ### 7. Review Instance Launch
+      Click on "Launch"
+      Select "Create a new key pair"
+      Name : dcos-cloud
+      Click on "Download Key Pair"
+      Click on "Launch Instances"
+      After "Your instances are now launching" message, go to the bottom and click "View Instances".
 <a name="check-out-created-instances"></a>
 ## Check out the created instances
    You can click on the top right refresh icon to refresh the content.
