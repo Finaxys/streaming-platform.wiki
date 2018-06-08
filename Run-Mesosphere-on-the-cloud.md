@@ -5,7 +5,7 @@
 
 <a name="requirements"></a>
 ## Requirements
-* Check out our documentation about [Mesosphere 1.10](https://github.com/Finaxys/streaming-platform/wiki/Mesosphere-DCOS-Installation) to install it or to have more information.
+* Check out our documentation about [Mesosphere 1.10](https://github.com/Finaxys/streaming-platform/wiki/Mesosphere-DCOS-Installation) to install it.
 
 <a name="run-mesosphere"></a>
 ## Run Mesosphere
