@@ -37,6 +37,10 @@ Our cluster is composed of 5 machines :<br/>
 - 1 Master 
 - 3 Agents
 
+Check out the schema describing the streaming-platform v2 VPC architecture below : 
+
+![vpc-architecture](https://github.com/Finaxys/streaming-platform/blob/master/images/vpc-architecture.png)
+
 
 # Create a VPC in AWS
 <a name="access-to-vpc-page"></a>
