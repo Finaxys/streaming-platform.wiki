@@ -1,6 +1,11 @@
 # Create a Virtual Private Network with Amazon Web Service
 
 <!-- MarkdownTOC -->
+Introduction
+- [What is a VPC](#what-is-a-vpc)
+- [Why using a VPC ?](#why-using-a-vpc)
+
+Create a VPC in AWS step by step
 - [Access to the VPC page](#access-to-vpc-page)
 - [Create a VPC](#create-vpc)
 - [Create a public subnet](#create-public-subnet)
@@ -16,6 +21,24 @@
 
 <!-- /MarkdownTOC -->
 
+# Introduction
+<a name="what-is-a-vpc"></a>
+## What is a VPC ?
+A **Virtual Private Cloud** (VPC) is a private cloud located inside a public cloud that enables you to experience the benefits of a virtualized network while using public cloud resources.<br/>
+
+Amazon provides a Virtual Private Cloud (**Amazon VPC**) service that enables you to launch AWS (Amazon Web Services) resources into a virtual network that you've defined. This virtual network closely resembles a traditional network that you'd operate in your own data center, with the benefits of using the scalable infrastructure of AWS. 
+
+<a name="why-using-a-vpc"></a>
+## Why using a VPC ?
+In VPC, we don't need any external hardware or VPN to setup our own network with our rules, this is the perfect setup in order to create a private channel between our own data center. And this is done by setting **private ip** and **public ip** (a public IP is also called **Elastic IP**) address to the machines.<br/>
+
+Our cluster is composed of 5 machines :<br/>
+- 1 Server (to install and configure Mesos DC/OS)
+- 1 Master 
+- 3 Agents
+
+
+# Create a VPC in AWS
 <a name="access-to-vpc-page"></a>
 ## Access to the VPC page
     Create your AWS account
