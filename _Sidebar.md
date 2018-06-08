@@ -12,6 +12,7 @@
 * [[Kibana-Installation]]
 * [[Jenkins-Installation]]
 * [[Docker-Installation]]
+* [[Mesosphere-DCOS-Installation]]
 
 
 
