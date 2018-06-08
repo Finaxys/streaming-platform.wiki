@@ -19,7 +19,7 @@ It abstracts the entire datacenter into a single pool of computing resources, si
 
 <a name="install-mesosphere"></a>
 ## Install Mesosphere v.10
-Click here to [install Mesophere DC/OS v1.10](https://docs.mesosphere.com/1.10/installing/oss/custom/gui/)
+Click here to [install Mesophere DC/OS v1.10](https://docs.mesosphere.com/1.10/installing/oss/custom/gui/).
 
 ## Configure Mesosphere
 After you've installed Mesosphere, run the GUI and open the appropriate URL with your favorite browser. You should see a window allowing you to configure the _Deployment Settings_ and _DC/OS Environment Settings_. Let's see now how to configure them.
