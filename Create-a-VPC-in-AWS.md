@@ -159,7 +159,7 @@ Check out the schema describing the streaming-platform v2 VPC architecture below
    ### 5. Add Tags
       Click "Next: Configure Security Group"
    ### 6. Configure Security Group
-      Assign a security group : Check "Create a **new** security group"
+      Assign a security group : Check "Create a new security group"
       Add the following config : 
           - Type : HTTP
           - Protocol : TCP
