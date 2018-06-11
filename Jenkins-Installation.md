@@ -1,7 +1,11 @@
-<!-- MarkdownTOC -->
+## What is Jenkins ?
 
+Jenkins offers a simple way to set up a continuous integration and continuous delivery environment for almost any combination of languages and source code repositories.<br />
+Since our MiniBig server runs on CentOS7, we will see how to install Jenkins on this distribution.
+
+<!-- MarkdownTOC -->
 - [Requirements](#requirements)
-- [How to install](#how-to-install)
+- [How to install Jenkins on CentOS 7 ?](#how-to-install)
 - [How to run Jenkins](#how-to-run-jenkins)
 - [Jenkins web interface](#jenkins-web-interface)
 
@@ -10,11 +14,11 @@
 <a name="requirements"></a>
 ## Requirements
 
-* CentOS 7
-* Java 8
+* [CentOS 7](https://www.centos.org/download/)
+* [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
 <a name="how-to-install"></a>
-## How to install 
+## How to install Jenkins on CentOS 7 ? 
 * sudo wget -O /etc/yum.repos.d/jenkins.repo https://pkg.jenkins.io/redhat/jenkins.repo
 * sudo rpm --import https://pkg.jenkins.io/redhat/jenkins.io.key
 * yum install jenkins
