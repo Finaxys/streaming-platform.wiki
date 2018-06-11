@@ -101,14 +101,18 @@ This will output FinanceFlinkProject-0.1.jar
     sudo docker-compose build --> Build docker-compose.yml
     sudo docker-compose up --> Run the 3 containers (Kafka, Zookeeper and Flink)
 
-### Get Kafka's container id
-    sudo docker ps
+### In order to set the static IPs, add in the bottom of docker-compose.yml :
+    networks:
+      vpcbr:
+          driver: bridge
+            ipam:
+              config:
+               - subnet: 10.5.0.0/16
+                 gateway: 10.5.0.1
 
-### Get the IP Adress of Kafka's container :  
-    sudo docker inspect <kafka_container_id> | grep "IPAddress"
-
-### Add Kafka's container IP address to the /etc/hosts file like this : 
-    172.20.0.3      kafka
+### Add both Kafka's and Zookeeper's container IP address to the /etc/hosts file like this : 
+    10.5.0.5      kafka
+    10.5.0.6      zookeeper
 
 ### Modify in your project the broker list to < IPAddress >:9092.
 Example :
