@@ -21,7 +21,8 @@ Docker : A container having containers inside (Kafka, Zookeeper, Flink)<br/>
 **Why choosing Docker instead of Virtual Machine ?<br />**
 
 On the one hand, a **Virtual Machine** is a virtual server that emulates a hardware server. A VM relies on the sytem's physical hardware to emulate the exact same environment on which you install your application.<br/>
-On the other hand, a **container** is a lightweight, stand-alone, executable package of a piece of software that includes everything needed to run it.
+On the other hand, a **container** is a lightweight, stand-alone, executable package of a piece of software that includes everything needed to run it.<br />
+For more information, check out our [Docker documentation](https://github.com/Finaxys/streaming-platform/wiki/Docker-Installation).
 
 <a name="glossary"></a>
 ## Glossary
