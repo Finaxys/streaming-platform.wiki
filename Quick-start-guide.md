@@ -33,10 +33,10 @@ Starting the project, we have installed the version **2018.1.1** but you are fre
 
 <a name="flink"></a>
 ## Flink 1.5
+Check out what is Flink on the Wiki about [Data Pipeline](https://github.com/Finaxys/streaming-platform/wiki/Platform-v2-Data-Pipeline#what-is-flink).
 - Download [Flink 1.5](https://flink.apache.org/downloads.html#latest-stable-release-v150).
 
 <a name="kafka"></a>
 ## Kafka 2.11
-Kafka is a distributed streaming platform used for building real-time data pipelines and streaming apps.<br />
-For more information, checkout the [official Kafka documentation](https://kafka.apache.org/intro).
-- Install [Kafka 2.11](https://github.com/Finaxys/streaming-platform/wiki/Kafka-Cluster-Installation) following the instructions given on the Wiki link.
+Check out what is Kafka on the Wiki about [Data Pipeline](https://github.com/Finaxys/streaming-platform/wiki/Platform-v2-Data-Pipeline#what-is-kafka).
+- Download [Kafka 2.11](https://github.com/Finaxys/streaming-platform/wiki/Kafka-Cluster-Installation) following the instructions given on the link.
