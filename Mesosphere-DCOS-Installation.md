@@ -18,10 +18,10 @@ For more information, check out the [official documentation](https://docs.mesosp
 It abstracts the entire datacenter into a single pool of computing resources, simplifying running distributed systems at scale.
 
 <a name="install-mesosphere"></a>
-## Install Mesosphere v.10
+## Install Mesosphere v1.10
 Click here to [install Mesosphere DC/OS GUI v1.10](https://docs.mesosphere.com/1.10/installing/oss/custom/gui/).
 
-You can force the version 1.10.7 by entering the following command line :<br />
+Note : If you want a specific version instead of the last stable, it can be done like the following :<br />
 `curl -O https://downloads.dcos.io/dcos/stable/1.10.7/dcos_generate_config.sh`
 
 <a name="what-next"></a>
