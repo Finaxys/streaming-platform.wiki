@@ -4,6 +4,7 @@
 * [[Streaming-as-a-Service]]
 * [[Quickstart]]
 * [[Platform v2 Data Pipeline]]
+* [[Apache Mesos vs Hadoop YARN]]
 
 ## Install Instructions
 * [[Kafka-Cluster-Installation]]
