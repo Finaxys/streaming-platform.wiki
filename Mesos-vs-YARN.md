@@ -1,4 +1,4 @@
-Both allow you to share resources in cluster of machines, but in what ways do they differ ?<br />
+Both allow you to share resources in cluster of machines, but how do they differ ?<br />
 
 Let's see together what are the main points.
 
