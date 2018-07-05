@@ -7,6 +7,8 @@ Streaming-platform is a project that takes a large volume of data from ATOM, and
 - [Kafka](#what-is-kafka)
 - [Flink](#what-is-flink)
 
+- [ELK] (#what-is-elk)
+
 <!-- /MarkdownTOC -->
 
 
@@ -65,3 +67,13 @@ In our case, we both extract data from Kafka topic and then we analyze and trans
 * **PriceConsumer** collects data from `TopicSAAS` topic using `CashByAgentSchema` for serialization/deserialization.<br/>
   Then it keeps the minimum of `bestAskPrice` (best current buy price) and the `bestBidPrice` (best current sell price) grouped by `obName` (the price name).<br/>
   Finally, it reinjects the result `(Price;bestAskPrice;bestBidPrice)` in another Kafka topic named `ResultMinMaxPrice`.
+
+<a name="what-is-elk"></a>
+## ELK
+"ELK" is the acronym for three open source projects: Elasticsearch, Logstash, and Kibana.
+
+Elasticsearch is a search and analytics engine. Logstash is a server‑side data processing pipeline that ingests data from multiple sources simultaneously, transforms it, and then sends it to a "stash" like Elasticsearch. Kibana lets users visualize data with charts and graphs in Elasticsearch.
+  
+The Elastic Stack is the next evolution of the ELK Stack.
+
+
