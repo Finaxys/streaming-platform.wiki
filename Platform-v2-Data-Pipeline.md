@@ -110,6 +110,12 @@ Start Logstash<br />
 Start Kibana (http://localhost:5601)<br />
 `./bin/kibana`
 
+Generate data with Atom<br />
+`In streaming-platform project -> ./inject-layer/ -> Start AtomGenerate`
+
+Launch AgentConsumer (and repeat the same process for _OrderConsumer_ and _PriceConsumer_)<br />
+`In streaming-platform project -> ./stream-layer2/ -> Start AgentConsumer`
+
 
 
 
