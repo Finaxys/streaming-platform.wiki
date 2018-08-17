@@ -7,7 +7,9 @@ Streaming-platform is a project that takes a large volume of data from ATOM, and
 - [Kafka](#what-is-kafka)
 - [Flink](#what-is-flink)
 
-- [ELK] (#what-is-elk)
+- [ELK](#what-is-elk)
+
+- [Run the entire data pipeline](#run-the-entire-data-pipeline)
 
 <!-- /MarkdownTOC -->
 
@@ -75,5 +77,41 @@ In our case, we both extract data from Kafka topic and then we analyze and trans
 Elasticsearch is a search and analytics engine. Logstash is a server‑side data processing pipeline that ingests data from multiple sources simultaneously, transforms it, and then sends it to a "stash" like Elasticsearch. Kibana lets users visualize data with charts and graphs in Elasticsearch.
   
 The Elastic Stack is the next evolution of the ELK Stack.
+
+<a name="run-the-entire-data-pipeline"></a>
+## Run the entire data pipeline
+Start zookeeper<br/>
+`bin/zookeeper-server-start.sh config/zookeeper.properties`
+
+Start kafka<br/>
+`bin/kafka-server-start.sh config/server.properties`
+
+Create a basic topic named: TopicSAAS<br />
+`bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic TopicSAAS`
+
+List all the topics<br />
+`bin/kafka-topics.sh --list --zookeeper localhost:2181`
+
+Describe TopicSAAS<br />
+`bin/kafka-topics.sh --describe --zookeeper localhost:2181 --topic TopicSAAS`
+
+Start a producer<br />
+`bin/kafka-console-producer.sh --broker-list localhost:9092 --topic TopicSAAS`
+
+Start a consumer<br />
+`bin/kafka-console-consumer.sh --zookeeper localhost:2181 --topic TopicSAAS --from-beginning`
+
+Start Elastic Search (http://localhost:9200)<br />
+`./bin/elasticsearch`
+
+Start Logstash<br />
+`./bin/logstash`
+
+Start Kibana (http://localhost:5601)<br />
+`./bin/kibana`
+
+
+
+
 
 
