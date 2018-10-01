@@ -3,18 +3,18 @@ This documentation refers to the [ansible-dcos](https://github.com/Finaxys/strea
 The goal here is to conceptually illustrate the project ansible-dcos and dive deeper into the subject from a developer point of view.
 
 ## Overview
-Let me introduce you the project.
+Let me introduce you the project.<br /><br />
 
 ![saas_functional_overview](https://github.com/Finaxys/streaming-platform/blob/master/images/saas_functional_overview.png)
 
 On the one hand, the Big Data developer has his source repository.<br />
 On the other hand, he has available infrastructure resources.<br />
-SAAS uses the resources to deploy the Big Data services, orchestrators, and software factory (output) according to the user’s specifications in the configuration file (input).
+SAAS uses the resources to deploy the Big Data services, orchestrators, and software factory (output) according to the user’s specifications in the configuration file (input).<br /><br />
 
 
 ![saas_technical_overview](https://github.com/Finaxys/streaming-platform/blob/master/images/saas_technical_overview.png)
 
-To make it, we used automation tools (Ansible, Vagrant) to automate the deployment, and a resource manager (Mesosphere) to manage the available infrastructure.
+To make it, we used automation tools (Ansible, Vagrant) to automate the deployment, and a resource manager (Mesosphere) to manage the available infrastructure.<br /><br />
 
 
 ![saas_with_used_technologies](https://github.com/Finaxys/streaming-platform/blob/master/images/saas_with_used_technologies.png)
