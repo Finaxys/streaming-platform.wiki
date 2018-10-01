@@ -20,14 +20,14 @@ See the [VagrantConfig.yaml](https://github.com/Finaxys/streaming-platform/blob/
 
 ## Mount a mini-cluster
 If it is the first time you install vagrant, please make sure you have the host-manager plugin installed :<br />
-`$ vagrant plugin install vagrant-hostmanager`
+`$> vagrant plugin install vagrant-hostmanager`
 
 The only thing you have to do is to type the following command :<br />
 `$> vagrant up`
 
 ## Destroy the mini-cluster
 If you want to erase the existing cluster, just type : <br />
-`$ vagrant destroy`
+`$> vagrant destroy`
 
 ## Results
 After the script has finished to launch, you can check the new created cluster in VirtualBox. <br />
