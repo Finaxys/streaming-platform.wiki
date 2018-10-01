@@ -19,4 +19,8 @@ To make it, we used automation tools (Ansible, Vagrant) to automate the deployme
 
 ![saas_with_used_technologies](https://github.com/Finaxys/streaming-platform/blob/master/images/saas_with_used_technologies.png)
 
-The above figure shows the hidden used technologies. During the internship, we deployed the stack on private infrastructures (Mini Big, VirtualBox mini-cluster),  and Cloud (AWS).
+The above figure shows the hidden used technologies. During the development of SAAS, we deployed the stack on private infrastructures (Mini Big, VirtualBox mini-cluster), but also on a public cloud (AWS. See [How to create a VPC in AWS](https://github.com/Finaxys/streaming-platform/wiki/Create-a-VPC-in-AWS)).<br />
+
+## Issues
+* Unresolved issue to deploy it on the MiniBig : https://jira.mesosphere.com/browse/DCOS_OSS-4156
+* Integrate the Jenkins Software Factory to the project not present yet.
