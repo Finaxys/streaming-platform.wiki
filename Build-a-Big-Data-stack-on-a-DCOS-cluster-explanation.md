@@ -17,7 +17,6 @@ SAAS uses the resources to deploy the Big Data services, orchestrators, and soft
 To make it, we used automation tools (Ansible, Vagrant) to automate the deployment, and a resource manager (Mesosphere) to manage the available infrastructure.
 
 
-
-Before we go further in the technical explanation, here is an overview of the used technologies : <br />
-
 ![saas_with_used_technologies](https://github.com/Finaxys/streaming-platform/blob/master/images/saas_with_used_technologies.png)
+
+The above figure shows the hidden used technologies. During the internship, we deployed the stack on private infrastructures (Mini Big, VirtualBox mini-cluster),  and Cloud (AWS).
