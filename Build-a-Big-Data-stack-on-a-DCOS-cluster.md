@@ -62,4 +62,4 @@ http://m1.dcos/service/kibana/app/kibana
 - Add Spark to the default services to install when it will be stable (https://jira.mesosphere.com/browse/DCOS_OSS-3443)
 
 ## Source
-This project is build on top of the official [ansible-dcos](https://github.com/dcos-labs/ansible-dcos) project.
+This project is build on top of the official [ansible-dcos](https://github.com/dcos-labs/ansible-dcos) project v0.7.0-dcos-1.11.
