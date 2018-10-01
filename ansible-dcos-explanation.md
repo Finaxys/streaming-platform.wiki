@@ -19,4 +19,5 @@ To make it, we used automation tools (Ansible, Vagrant) to automate the deployme
 
 
 Before we go further in the technical explanation, here is an overview of the used technologies : <br />
+
 ![saas_with_used_technologies](https://github.com/Finaxys/streaming-platform/blob/master/images/saas_with_used_technologies.png)
