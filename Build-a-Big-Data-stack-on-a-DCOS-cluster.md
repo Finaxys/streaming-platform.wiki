@@ -19,7 +19,7 @@ Edit the [inventory](https://github.com/Finaxys/streaming-platform/blob/master/a
 `$> gedit inventory `
 
 ## Check the cluster
-Verify that the machines are with ansible <br />
+Verify that the machines are up with ansible <br />
 `$> ansible all -i inventory -m ping`
 
 ## Configuration
