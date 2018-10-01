@@ -58,7 +58,7 @@ http://localhost:9000/api/v1/namespaces/default/services/flink-jobmanager:8081/p
 http://m1.dcos/service/kibana/app/kibana
 
 ## Improvements
-- Integrate the generation of cluster inside the ./saas.sh by specifying a boolean to true for example.
+- Integrate the generation of cluster (our [dcos-vagrant](https://github.com/Finaxys/streaming-platform/wiki/Mount-a-DCOS-mini-cluster) project) with this current project. We can think about adding a boolean in a configuration file or in the script ./saas.sh. 
 - Add Spark to the default services to install when it will be stable (https://jira.mesosphere.com/browse/DCOS_OSS-3443)
 
 ## Source
