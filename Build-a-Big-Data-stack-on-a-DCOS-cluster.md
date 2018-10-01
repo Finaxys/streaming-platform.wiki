@@ -10,17 +10,22 @@ It allows you to automatically install and deploy  the Big Data stack (services,
 * Ansible 2.1.4+
 * Virtualbox 5.2.12+
 
+## Working directory
+Make sure you are in the ansible-dcos project. <br />
+`$> cd ansible-dcos`
+
 ## Specify the machines IP addresses
 Edit the [inventory](https://github.com/Finaxys/streaming-platform/blob/master/ansible-dcos/inventory) file (INI-format), located at the base path of the project and specify your machines.<br />
 `$> gedit inventory `
 
-## Verify they are running with ansible
+## Check the cluster
+Verify that the machines are with ansible <br />
 `$> ansible all -i inventory -m ping`
 
 ## Configuration
 
 ### Use the default configuration
-The default configuration is specified in the [group_vars/saas.yaml](https://github.com/Finaxys/streaming-platform/blob/master/ansible-dcos/group_vars/saas.yaml.example).
+The default configuration is specified in [group_vars/saas.yaml.example](https://github.com/Finaxys/streaming-platform/blob/master/ansible-dcos/group_vars/saas.yaml.example).
 The default configuration contains : 
 * Flink 1.4.2
 * Kafka 2.3.0-1.1.0
@@ -37,10 +42,10 @@ Edit your newly created file, and specify the Big Data services you want to inst
 
 ## Launch
 If you use the default file saas.yaml.example<br />
-> $> ./saas.sh
+`$> ./saas.sh`
 
-Or, if you use your custom file, launch the saas.sh script with your configuration file located in group_vars/ folder, specified as argument : <br />
-> $> ./saas.sh myConfig.yaml
+Or, if you use your custom file, launch the saas.sh script with your configuration file located in **group_vars/** folder, specified as argument : <br />
+`$> ./saas.sh myConfig.yaml`
 
 ## Results
 ### Kubernetes
@@ -55,3 +60,6 @@ http://m1.dcos/service/kibana/app/kibana
 ## Improvements
 - Integrate the generation of cluster inside the ./saas.sh by specifying a boolean to true for example.
 - Add Spark to the default services to install when it will be stable (https://jira.mesosphere.com/browse/DCOS_OSS-3443)
+
+## Source
+This project is build on top of the official [ansible-dcos](https://github.com/dcos-labs/ansible-dcos) project.
