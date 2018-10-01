@@ -21,6 +21,10 @@ The default configuration allows you to :
 * Ansible 2.1.4+
 * Virtualbox 5.2.12+
 
+## Working directory
+Make sure you are in the dcos-vagrant project.<br />
+`$> cd dcos-vagrant`
+
 ## Mount the mini-cluster
 If it is the first time you install vagrant, please make sure you have the vagrant host-manager plugin installed :<br />
 `$> vagrant plugin install vagrant-hostmanager`
