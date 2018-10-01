@@ -19,7 +19,7 @@ See the [VagrantConfig.yaml](https://github.com/Finaxys/streaming-platform/blob/
 * Virtualbox 5.2.12+
 
 ## Mount a mini-cluster
-If it is the first time you install vagrant, please make sure you have the host-manager plugin installed :<br />
+If it is the first time you install vagrant, please make sure you have the vagrant host-manager plugin installed :<br />
 `$> vagrant plugin install vagrant-hostmanager`
 
 The only thing you have to do is to type the following command :<br />
