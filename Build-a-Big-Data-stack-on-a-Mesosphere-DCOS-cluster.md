@@ -21,6 +21,12 @@ Edit the [inventory](https://github.com/Finaxys/streaming-platform/blob/master/a
 
 ### Use the default configuration
 The default configuration is specified in the [group_vars/saas.yaml](https://github.com/Finaxys/streaming-platform/blob/master/ansible-dcos/group_vars/saas.yaml.example).
+The default configuration contains : 
+* Flink 1.4.2
+* Kafka 2.3.0-1.1.0
+* Elastic 2.4.0-5.6.9
+* Logstash 2.3.4
+* Kibana 2.4.0-5.6.9
 
 ### Use your own configuration
 Copy the default file to a new one, let's say _myConfig.yaml_<br />
