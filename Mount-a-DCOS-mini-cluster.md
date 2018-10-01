@@ -42,3 +42,6 @@ You can also do it through the command line by pinging them with Ansible :<br />
 `$> ansible all -i inventory -m ping`
 
 You can check that DC/OS has been correctly installed by opening the giving link `http://m1.dcos/` in your favorite web browser.
+
+## Sources
+This project is build on top of the official [dcos-vagrant](https://github.com/dcos/dcos-vagrant) project v1.3.0.
