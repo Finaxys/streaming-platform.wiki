@@ -5,6 +5,7 @@
 * [[Quickstart]]
 * [[Platform v2 Data Pipeline]]
 * [[Mesos vs YARN]]
+* [[Mount a DCOS mini cluster]]
 
 ## Install Instructions
 * [[Kafka-Cluster-Installation]]
