@@ -3,14 +3,17 @@ This documentation refers to the [dcos-vagrant](https://github.com/Finaxys/strea
 It allows you to create mini-cluster, that is to say a local cluster identical to the production's one, without High Availability (HA).<br />
 
 The default configuration allows you to :
-- Install Mesosphere DC/OS on the cluster.
-- Create a usable cluster ready-to-use for building a Big Data Stack with our [ansible-dcos](https://github.com/Finaxys/streaming-platform/tree/master/ansible-dcos) project : 
+- Create a ready-to-use cluster for building a Big Data Stack with our [ansible-dcos](https://github.com/Finaxys/streaming-platform/tree/master/ansible-dcos) project : 
   * 1 master
   * 4 private agent
   * 1 public agent
   * 1 boot
 
-See the [VagrantConfig.yaml](https://github.com/Finaxys/streaming-platform/blob/master/dcos-vagrant/VagrantConfig.yaml) file, located in the base directory for more information (config for RAM, CPU...).
+  See the [VagrantConfig.yaml](https://github.com/Finaxys/streaming-platform/blob/master/dcos-vagrant/VagrantConfig.yaml) file, located in the base directory for more information (config for RAM, CPU...).
+
+- Install Mesosphere DC/OS on the cluster.
+
+
 
 ## Prerequisites
 * A 32 GB RAM machine minimum
