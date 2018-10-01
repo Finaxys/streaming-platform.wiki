@@ -6,6 +6,7 @@
 * [[Platform v2 Data Pipeline]]
 * [[Mesos vs YARN]]
 * [[Mount a DCOS mini cluster]]
+* [[Build a Big Data stack on a DCOS cluster]]
 
 ## Install Instructions
 * [[Kafka-Cluster-Installation]]
@@ -16,7 +17,6 @@
 * [[Jenkins-Installation]]
 * [[Docker-Installation]]
 * [[Mesosphere-DCOS-Installation]]
-* [[ Build a Big Data stack on a DCOS cluster ]]
 
 
 ## ATOM
