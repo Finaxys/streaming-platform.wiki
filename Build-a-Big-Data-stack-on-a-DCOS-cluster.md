@@ -6,9 +6,9 @@ It allows you to automatically install and deploy  the Big Data stack (services,
 * A Mesosphere DC/OS cluster
 * Java 1.8
 * A 32 GB RAM machine minimum
-* Vagrant 2.1.4
-* Ansible 2.5.5
-* Virtualbox 5.2.12+
+* Vagrant 2.1.1
+* Ansible 2.6.1
+* Virtualbox 5.2.14+
 
 ## Working directory
 Make sure you are in the ansible-dcos project. <br />
