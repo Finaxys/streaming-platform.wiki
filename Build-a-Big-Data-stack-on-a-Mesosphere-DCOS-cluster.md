@@ -1,0 +1,47 @@
+## Description
+This documentation refers to the [ansible-dcos](https://github.com/Finaxys/streaming-platform/tree/master/ansible-dcos) project.<br />
+It allows you to automatically install and deploy  the Big Data stack (services, orchestrators, software factory) on an existing cluster with Mesosphere DC/OS installed on it. If you have to build a local one, please check our tutorial [Mount a DCOS mini cluster](https://github.com/Finaxys/streaming-platform/wiki/Mount-a-DCOS-mini-cluster).
+
+## Prerequisites
+* A Mesosphere DC/OS cluster
+* Java 1.8
+* A 32 GB RAM machine minimum
+* Vagrant 1.9.1 +
+* Ansible 2.1.4+
+* Virtualbox 5.2.12+
+
+## Specify the machines IP addresses
+Edit the [inventory](https://github.com/Finaxys/streaming-platform/blob/master/ansible-dcos/inventory) file (INI-format), located at the base path of the project and specify your machines.<br />
+`$> gedit inventory `
+
+## Verify they are running with ansible
+`$> ansible all -i inventory -m ping`
+
+## Configuration
+
+### Use the default configuration
+The default configuration is specified in the [group_vars/saas.yaml](https://github.com/Finaxys/streaming-platform/blob/master/ansible-dcos/group_vars/saas.yaml.example).
+
+### Use your own configuration
+Copy the default file to a new one, let's say _myConfig.yaml_<br />
+`$> cp group_vars/saas.example.yaml group_vars/myConfig.yaml`
+
+Edit your newly created file, and specify the Big Data services you want to install, their versions, your source project path, etc...<br />
+`$> gedit group_vars/myConfig.yaml`
+
+## Launch
+If you use the default file saas.yaml.example<br />
+> $> ./saas.sh
+
+Or, if you use your custom file, launch the saas.sh script with your configuration file located in group_vars/ folder, specified as argument : <br />
+> $> ./saas.sh myConfig.yaml
+
+## Results
+### Kubernetes
+http://localhost:9000/api/v1/namespaces/kube-system/services/kubernetes-dashboard/proxy/#!/overview?namespace=default
+
+### Flink
+http://localhost:9000/api/v1/namespaces/default/services/flink-jobmanager:8081/proxy
+
+### Kibana
+http://m1.dcos/service/kibana/app/kibana
