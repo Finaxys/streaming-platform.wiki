@@ -8,6 +8,7 @@
 * [[Mount a DCOS mini cluster]]
 * [[Build a Big Data stack on a DCOS cluster]]
 * [[Build a Big Data stack on a DCOS cluster explanation]]
+* [[Mini big refurbishing procedure]]
 
 ## Install Instructions
 * [[Kafka-Cluster-Installation]]
