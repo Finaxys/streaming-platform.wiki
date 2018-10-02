@@ -96,7 +96,7 @@ In _/etc/ntp.conf_, put the first machine's clock as clock reference (before any
 `$> systemctl status ntpd`<br />
 
 ### Result
-The command ntpstat should output you something like this :< br/>
+The command ntpstat should output you something like this :<br />
 `synchronised to NTP server (10.10.10.11) at stratum 7 `<br />
    `time correct to within 34 ms`<br />
    `polling server every 1024 s`
