@@ -1,6 +1,5 @@
 ## Description
 This is the refurbishing procedure of the MiniBig and configuration, in order to deploy DC/OS on it.<br />You have to repeat the procedure on every machine you want to deploy DC/OS.<br />
-Here we install 
 
 ## What is MiniBig ?
 The MiniBig is our bare-metal cluster, composed of 6 machines + 1 controller.<br />
@@ -97,6 +96,10 @@ In _/etc/ntp.conf_, put the first machine's clock as clock reference (before any
 `$> systemctl status ntpd`<br />
 
 ### Result
-A
+The command ntpstat should output you something like this :< br/>
+`synchronised to NTP server (10.10.10.11) at stratum 7 `<br />
+   `time correct to within 34 ms`<br />
+   `polling server every 1024 s`
+
 
 ## See also
