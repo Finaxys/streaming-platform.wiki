@@ -25,7 +25,7 @@ The above figure shows the hidden used technologies. During the development of S
 
 
 ## Issues
-* Unresolved issues after the build finishes. No error but there is no way to access the GUI DC/OS Dashboard.: 
+* Unresolved issues after the build finishes. No error but there is no way to access the GUI DC/OS Dashboard : 
     * https://jira.mesosphere.com/browse/DCOS_OSS-4156
     * https://github.com/dcos-labs/ansible-dcos/issues/26
 
